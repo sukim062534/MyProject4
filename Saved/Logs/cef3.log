@@ -1,0 +1,9 @@
+[20976:6436:0629/130501.833:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[20976:20944:0629/130501.941:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[20976:6436:0629/130502.015:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[16152:22292:0629/130509.818:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-71547540997FE36FFFD45D76D52E5619 will be ignored
+[6604:11144:0629/130541.323:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 8-F5051BE480E17F94E61059970EF0E3F5 will be ignored
+[20976:6436:0629/130721.878:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[20976:6436:0629/130732.075:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[20976:6436:0629/131242.301:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[20976:6436:0629/135138.327:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

@@ -1,0 +1,1598 @@
+﻿Log file open, 06/29/26 11:19:53
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogProfilingDebugging: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogWindows: Started CrashReportClient (pid=20492)
+LogWindows: Custom abort handler registered for crash reporting.
+LogInit: Display: Running engine for game: MyProject4
+LogCore: UTS: Unreal Trace Server launched successfully
+LogTrace: Initializing trace...
+LogCore: Display: Requested channels: 'cpu,gpu,frame,log,bookmark,screenshot,region'
+LogCore: No trace connection. Tracing to in-memory cache.
+LogTrace: Display: Control listening on port 32926
+LogTrace: Finished trace initialization.
+LogCsvProfiler: Display: Metadata set : platform="Windows"
+LogCsvProfiler: Display: Metadata set : config="Development"
+LogCsvProfiler: Display: Metadata set : buildversion="++UE5+Release-5.7-CL-51494982"
+LogCsvProfiler: Display: Metadata set : engineversion="5.7.4-51494982+++UE5+Release-5.7"
+LogCsvProfiler: Display: Metadata set : enginereleaseversion="5.7.4"
+LogCsvProfiler: Display: Metadata set : os="Windows 10 (22H2) [10.0.19045.6466] "
+LogCsvProfiler: Display: Metadata set : cpu="GenuineIntel|Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz"
+LogCsvProfiler: Display: Metadata set : pgoenabled="0"
+LogCsvProfiler: Display: Metadata set : pgoprofilingenabled="0"
+LogCsvProfiler: Display: Metadata set : ltoenabled="0"
+LogCsvProfiler: Display: Metadata set : asan="0"
+LogCsvProfiler: Display: Metadata set : mergedmodules="0"
+LogCsvProfiler: Display: Metadata set : commandline="" C:\Work\MyProject4\MyProject4.uproject -AUTH_LOGIN=unused -AUTH_PASSWORD=fc826f73c7434509b6564265310950cf -AUTH_TYPE=exchangecode -epicapp=UE_5.7 -epicenv=Prod -EpicPortal -epicusername=sukim0625 -epicuserid=46891c453d694f01b9373961ba8a1d91 -epiclocale=ko -epicsandboxid=ue""
+LogCsvProfiler: Display: Metadata set : loginid="ff75b4fa4aa6b2aab54024831e71dda1"
+LogCsvProfiler: Display: Metadata set : llm="0"
+LogStats: Stats thread started at 0.331616
+LogCsvProfiler: Display: Metadata set : systemresolution.resx="1280"
+LogCsvProfiler: Display: Metadata set : systemresolution.resy="720"
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +9:00, Platform Override: ''
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-69EACDCB4B468629C63B9CA5836E4B79
+         Session CrashGUID >====================================================
+LogConfig: No local boot hotfix file found at: [../../../../../../Work/MyProject4/Saved/PersistentDownloadDir/HotfixForNextBoot.txt]
+LogAudio: Display: Pre-Initializing Audio Device Manager...
+LogAudio: Display: AudioInfo: 'OPUS' Registered
+LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+LogAudio: Display: AudioInfo: 'OGG' Registered
+LogAudio: Display: AudioInfo: 'ADPCM' Registered
+LogAudio: Display: AudioInfo: 'PCM' Registered
+LogAudio: Display: AudioInfo: 'BINKA' Registered
+LogAudio: Display: AudioInfo: 'RADA' Registered
+LogAudio: Display: Audio Device Manager Pre-Initialized
+LogPluginManager: Looking for build plugins target receipt
+LogPluginManager: Unable to find target receipt in path: ../../../../../../Work/MyProject4/Binaries/Win64/*.target
+LogAssetRegistry: Display: No AssetDiscovery cache present at ../../../../../../Work/MyProject4/Intermediate/CachedAssetRegistryDiscovery.bin. AssetRegistry discovery of files will be uncached.
+LogConfig: Display: Loading Android ini files took 0.04 seconds
+LogConfig: Display: Loading IOS ini files took 0.04 seconds
+LogConfig: Display: Loading Linux ini files took 0.06 seconds
+LogConfig: Display: Loading Mac ini files took 0.03 seconds
+LogConfig: Display: Loading TVOS ini files took 0.05 seconds
+LogConfig: Display: Loading Unix ini files took 0.04 seconds
+LogConfig: Display: Loading VulkanPC ini files took 0.03 seconds
+LogConfig: Display: Loading Windows ini files took 0.04 seconds
+LogConfig: Display: Loading VisionOS ini files took 0.04 seconds
+LogPluginManager: Found matching target receipt: ../../../Engine/Binaries/Win64/UnrealEditor.target
+LogPluginManager: Looking for enabled plugins target receipt
+LogPluginManager: Unable to find target receipt in path: ../../../../../../Work/MyProject4/Binaries/Win64/*.target
+LogPluginManager: Found matching target receipt: ../../../Engine/Binaries/Win64/UnrealEditor.target
+LogPluginManager: Mounting Engine plugin AudioInsights
+LogPluginManager: Mounting Engine plugin BaseMaterial
+LogPluginManager: Mounting Engine plugin Bridge
+LogPluginManager: Mounting Engine plugin ChaosCloth
+LogPluginManager: Mounting Engine plugin ChaosInsights
+LogPluginManager: Mounting Engine plugin ChaosVD
+LogPluginManager: Mounting Engine plugin CmdLinkServer
+LogPluginManager: Mounting Engine plugin EnhancedInput
+LogPluginManager: Mounting Engine plugin Fab
+LogPluginManager: Mounting Engine plugin IoStoreInsights
+LogPluginManager: Mounting Engine plugin MassInsights
+LogPluginManager: Mounting Engine plugin MeshPainting
+LogPluginManager: Mounting Engine plugin RenderGraphInsights
+LogPluginManager: Mounting Engine plugin UbaController
+LogPluginManager: Mounting Engine plugin TraceUtilities
+LogPluginManager: Mounting Engine plugin WorldMetrics
+LogPluginManager: Mounting Engine plugin XGEController
+LogPluginManager: Mounting Engine plugin AssetManagerEditor
+LogPluginManager: Mounting Engine plugin OodleNetwork
+LogPluginManager: Mounting Engine plugin ChangelistReview
+LogPluginManager: Mounting Engine plugin ColorGrading
+LogPluginManager: Mounting Engine plugin BlueprintHeaderView
+LogPluginManager: Mounting Engine plugin CryptoKeys
+LogPluginManager: Mounting Engine plugin CurveEditorTools
+LogPluginManager: Mounting Engine plugin DataValidation
+LogPluginManager: Mounting Engine plugin EditorDebugTools
+LogPluginManager: Mounting Engine plugin EditorScriptingUtilities
+LogPluginManager: Mounting Engine plugin EngineAssetDefinitions
+LogPluginManager: Mounting Engine plugin FacialAnimation
+LogPluginManager: Mounting Engine plugin GameplayTagsEditor
+LogPluginManager: Mounting Engine plugin GeometryMode
+LogPluginManager: Mounting Engine plugin MacGraphicsSwitching
+LogPluginManager: Mounting Engine plugin MaterialAnalyzer
+LogPluginManager: Mounting Engine plugin MeshLODToolset
+LogPluginManager: Mounting Engine plugin ModelingToolsEditorMode
+LogPluginManager: Mounting Engine plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting Engine plugin PluginBrowser
+LogPluginManager: Mounting Engine plugin ProxyLODPlugin
+LogPluginManager: Mounting Engine plugin SequencerAnimTools
+LogPluginManager: Mounting Engine plugin SpeedTreeImporter
+LogPluginManager: Mounting Engine plugin StylusInput
+LogPluginManager: Mounting Engine plugin UMGWidgetPreview
+LogPluginManager: Mounting Engine plugin UVEditor
+LogPluginManager: Mounting Engine plugin WorldPartitionHLODUtilities
+LogPluginManager: Mounting Engine plugin DatasmithContent
+LogPluginManager: Mounting Engine plugin GLTFExporter
+LogPluginManager: Mounting Engine plugin VariantManager
+LogPluginManager: Mounting Engine plugin VariantManagerContent
+LogPluginManager: Mounting Engine plugin AlembicImporter
+LogPluginManager: Mounting Engine plugin AndroidMedia
+LogPluginManager: Mounting Engine plugin AvfMedia
+LogPluginManager: Mounting Engine plugin ImgMedia
+LogPluginManager: Mounting Engine plugin MediaCompositing
+LogPluginManager: Mounting Engine plugin MediaPlate
+LogPluginManager: Mounting Engine plugin MediaPlayerEditor
+LogPluginManager: Mounting Engine plugin WebMMedia
+LogPluginManager: Mounting Engine plugin WmfMedia
+LogPluginManager: Mounting Engine plugin MetaHumanSDK
+LogPluginManager: Mounting Engine plugin Takes
+LogPluginManager: Mounting Engine plugin Cascade
+LogPluginManager: Mounting Engine plugin Niagara
+LogPluginManager: Mounting Engine plugin NiagaraPreviewContent
+LogPluginManager: Mounting Engine plugin NiagaraSimCaching
+LogPluginManager: Mounting Engine plugin InterchangeAssets
+LogPluginManager: Mounting Engine plugin InterchangeEditor
+LogPluginManager: Mounting Engine plugin Interchange
+LogPluginManager: Mounting Engine plugin ActorSequence
+LogPluginManager: Mounting Engine plugin LevelSequenceEditor
+LogPluginManager: Mounting Engine plugin SequencerScripting
+LogPluginManager: Mounting Engine plugin SequenceValidator
+LogPluginManager: Mounting Engine plugin TemplateSequence
+LogPluginManager: Mounting Engine plugin EOSShared
+LogPluginManager: Mounting Engine plugin OnlineBase
+LogPluginManager: Mounting Engine plugin OnlineServices
+LogPluginManager: Mounting Engine plugin OnlineSubsystem
+LogPluginManager: Mounting Engine plugin OnlineSubsystemNull
+LogPluginManager: Mounting Engine plugin OnlineSubsystemUtils
+LogPluginManager: Mounting Engine plugin ActorLayerUtilities
+LogPluginManager: Mounting Engine plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin AndroidFileServer
+LogPluginManager: Mounting Engine plugin AndroidMoviePlayer
+LogPluginManager: Mounting Engine plugin AndroidPermission
+LogPluginManager: Mounting Engine plugin AppleImageUtils
+LogPluginManager: Mounting Engine plugin AppleMoviePlayer
+LogPluginManager: Mounting Engine plugin ArchVisCharacter
+LogPluginManager: Mounting Engine plugin AssetTags
+LogPluginManager: Mounting Engine plugin AudioCapture
+LogPluginManager: Mounting Engine plugin AudioSynesthesia
+LogPluginManager: Mounting Engine plugin AudioWidgets
+LogPluginManager: Mounting Engine plugin CableComponent
+LogPluginManager: Mounting Engine plugin ChunkDownloader
+LogPluginManager: Mounting Engine plugin ComputeFramework
+LogPluginManager: Mounting Engine plugin CustomMeshComponent
+LogPluginManager: Mounting Engine plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin GeometryCache
+LogPluginManager: Mounting Engine plugin GeometryProcessing
+LogPluginManager: Mounting Engine plugin GoogleCloudMessaging
+LogPluginManager: Mounting Engine plugin GooglePAD
+LogPluginManager: Mounting Engine plugin HairStrands
+LogPluginManager: Mounting Engine plugin InputDebugging
+LogPluginManager: Mounting Engine plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin LocationServicesBPLibrary
+LogPluginManager: Mounting Engine plugin MeshModelingToolset
+LogPluginManager: Mounting Engine plugin Metasound
+LogPluginManager: Mounting Engine plugin MobilePatchingUtils
+LogPluginManager: Mounting Engine plugin MsQuic
+LogPluginManager: Mounting Engine plugin ProceduralMeshComponent
+LogPluginManager: Mounting Engine plugin PropertyAccessEditor
+LogPluginManager: Mounting Engine plugin PropertyBindingUtils
+LogPluginManager: Mounting Engine plugin ResonanceAudio
+LogPluginManager: Mounting Engine plugin RigVM
+LogPluginManager: Mounting Engine plugin SoundFields
+LogPluginManager: Mounting Engine plugin StateTree
+LogPluginManager: Mounting Engine plugin Synthesis
+LogPluginManager: Mounting Engine plugin WaveTable
+LogPluginManager: Mounting Engine plugin WebMMoviePlayer
+LogPluginManager: Mounting Engine plugin WindowsDeviceProfileSelector
+LogPluginManager: Mounting Engine plugin SignificanceManager
+LogPluginManager: Mounting Engine plugin WindowsMoviePlayer
+LogPluginManager: Mounting Engine plugin Paper2D
+LogPluginManager: Mounting Engine plugin AISupport
+LogPluginManager: Mounting Engine plugin EnvironmentQueryEditor
+LogPluginManager: Mounting Engine plugin ACLPlugin
+LogPluginManager: Mounting Engine plugin AnimationData
+LogPluginManager: Mounting Engine plugin AnimationModifierLibrary
+LogPluginManager: Mounting Engine plugin BlendSpaceMotionAnalysis
+LogPluginManager: Mounting Engine plugin ControlRig
+LogPluginManager: Mounting Engine plugin ControlRigModules
+LogPluginManager: Mounting Engine plugin ControlRigSpline
+LogPluginManager: Mounting Engine plugin DeformerGraph
+LogPluginManager: Mounting Engine plugin EaseCurveTool
+LogPluginManager: Mounting Engine plugin GameplayInsights
+LogPluginManager: Mounting Engine plugin IKRig
+LogPluginManager: Mounting Engine plugin RigLogic
+LogPluginManager: Mounting Engine plugin SkeletalMeshModelingTools
+LogPluginManager: Mounting Engine plugin CameraShakePreviewer
+LogPluginManager: Mounting Engine plugin TweeningUtils
+LogPluginManager: Mounting Engine plugin EngineCameras
+LogPluginManager: Mounting Engine plugin GameplayCameras
+LogPluginManager: Mounting Engine plugin CompositeCore
+LogPluginManager: Mounting Engine plugin AnimationSharing
+LogPluginManager: Mounting Engine plugin CLionSourceCodeAccess
+LogPluginManager: Mounting Engine plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting Engine plugin DumpGPUServices
+LogPluginManager: Mounting Engine plugin GitSourceControl
+LogPluginManager: Mounting Engine plugin GPUReshape
+LogPluginManager: Mounting Engine plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting Engine plugin N10XSourceCodeAccess
+LogPluginManager: Mounting Engine plugin NamingTokens
+LogPluginManager: Mounting Engine plugin NullSourceCodeAccess
+LogPluginManager: Mounting Engine plugin PerforceSourceControl
+LogPluginManager: Mounting Engine plugin PixWinPlugin
+LogPluginManager: Mounting Engine plugin PlasticSourceControl
+LogPluginManager: Mounting Engine plugin PluginUtils
+LogPluginManager: Mounting Engine plugin ProjectLauncher
+LogPluginManager: Mounting Engine plugin PropertyAccessNode
+LogPluginManager: Mounting Engine plugin RenderDocPlugin
+LogPluginManager: Mounting Engine plugin RiderSourceCodeAccess
+LogPluginManager: Mounting Engine plugin SubversionSourceControl
+LogPluginManager: Mounting Engine plugin TextureFormatOodle
+LogPluginManager: Mounting Engine plugin UObjectPlugin
+LogPluginManager: Mounting Engine plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting Engine plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting Engine plugin AdvancedRenamer
+LogPluginManager: Mounting Engine plugin AutomationUtils
+LogPluginManager: Mounting Engine plugin BackChannel
+LogPluginManager: Mounting Engine plugin ChaosCaching
+LogPluginManager: Mounting Engine plugin ChaosEditor
+LogPluginManager: Mounting Engine plugin ChaosNiagara
+LogPluginManager: Mounting Engine plugin ChaosSolverPlugin
+LogPluginManager: Mounting Engine plugin ChaosUserDataPT
+LogPluginManager: Mounting Engine plugin CharacterAI
+LogPluginManager: Mounting Engine plugin Dataflow
+LogPluginManager: Mounting Engine plugin EditorDataStorage
+LogPluginManager: Mounting Engine plugin EditorDataStorageFeatures
+LogPluginManager: Mounting Engine plugin EditorPerformance
+LogPluginManager: Mounting Engine plugin EditorTelemetry
+LogPluginManager: Mounting Engine plugin Fracture
+LogPluginManager: Mounting Engine plugin FullBodyIK
+LogPluginManager: Mounting Engine plugin GeometryCollectionPlugin
+LogPluginManager: Mounting Engine plugin GeometryDataflow
+LogPluginManager: Mounting Engine plugin GeometryFlow
+LogPluginManager: Mounting Engine plugin GlobalConfigurationData
+LogPluginManager: Mounting Engine plugin LevelSequenceNavigatorBridge
+LogPluginManager: Mounting Engine plugin LocalizableMessage
+LogPluginManager: Mounting Engine plugin LowLevelNetTrace
+LogPluginManager: Mounting Engine plugin MeshModelingToolsetExp
+LogPluginManager: Mounting Engine plugin NFORDenoise
+LogPluginManager: Mounting Engine plugin PlanarCut
+LogPluginManager: Mounting Engine plugin PlatformCrypto
+LogPluginManager: Mounting Engine plugin PythonScriptPlugin
+LogPluginManager: Mounting Engine plugin RuntimeTelemetry
+LogPluginManager: Mounting Engine plugin SequenceNavigator
+LogPluginManager: Mounting Engine plugin SkeletalReduction
+LogPluginManager: Mounting Engine plugin ToolPresets
+LogPluginManager: Mounting Engine plugin TcpMessaging
+LogPluginManager: Mounting Engine plugin UdpMessaging
+LogPluginManager: Mounting Engine plugin NNEDenoiser
+LogPluginManager: Mounting Engine plugin NNERuntimeORT
+LogPluginManager: Mounting Engine plugin LauncherChunkInstaller
+LogPluginManager: Mounting Engine plugin InterchangeTests
+LogPluginManager: Mounting Engine plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting Engine plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting Engine plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting Engine plugin XInputDevice
+LogPluginManager: Mounting Engine plugin PortableObjectFileDataSource
+LogPluginManager: Mounting Engine plugin LightMixer
+LogPluginManager: Mounting Engine plugin ObjectMixer
+LogPluginManager: Mounting Engine plugin OnlineSubsystemIOS
+LogPluginManager: Mounting Engine plugin BaseCharacterFXEditor
+SourceControl: Revision control is disabled
+SourceControl: Revision control is disabled
+SourceControl: Revision control is disabled
+LogEOSShared: Loaded "C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll"
+LogEOSShared: FEOSSDKManager::Initialize Initializing EOSSDK Version:1.19.0.3-49960398
+LogInit: Using libcurl 8.12.1
+LogInit:  - built for Windows
+LogInit:  - supports SSL with OpenSSL/1.1.1t
+LogInit:  - supports HTTP deflate (compression) using libz 1.3
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_TLSAUTH_SRP
+LogInit:      CURL_VERSION_HTTP2
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - CVarHttpCurlReuseConnectionEnabled = true  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogInit: CreateHttpThread using FCurlMultiPollEventLoopHttpThread
+LogInit: Creating http thread with maximum 256 concurrent requests
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: Created online subsystem instance for: NULL
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+LogConfig: Applying CVar settings from Section [/Script/CompositeCore.CompositeCorePluginSettings] File [Engine]
+LogWindows: Failed to load 'WinPixGpuCapturer.dll' (GetLastError=126)
+LogWindows: File 'WinPixGpuCapturer.dll' does not exist
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogConfig: Applying CVar settings from Section [/Script/RenderDocPlugin.RenderDocPluginSettings] File [Engine]
+RenderDocPlugin: Display: RenderDoc plugin will not be loaded. Use '-AttachRenderDoc' on the cmd line or enable 'renderdoc.AutoAttach' in the plugin settings.
+LogStudioTelemetry: Started StudioTelemetry Session
+LogNFORDenoise: NFORDenoise function starting up
+LogStudioTelemetry: Started StudioTelemetry Session
+LogInit: ExecutableName: UnrealEditor.exe
+LogInit: Build: ++UE5+Release-5.7-CL-51494982
+LogInit: Platform=WindowsEditor
+LogInit: MachineId=ff75b4fa4aa6b2aab54024831e71dda1
+LogInit: DeviceId=
+LogInit: Engine Version: 5.7.4-51494982+++UE5+Release-5.7
+LogInit: Compatible Engine Version: 5.7.0-47537391+++UE5+Release-5.7
+LogInit: Net CL: 47537391
+LogInit: OS: Windows 10 (22H2) [10.0.19045.6466] (), CPU: Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz, GPU: NVIDIA GeForce RTX 2060
+LogInit: CPU Model ID: 69ea, microcode revision: b4
+LogInit: Compiled (64-bit): Mar  6 2026 12:43:05
+LogInit: Architecture: x64
+LogInit: Compiled with Visual C++: 19.44.35223.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE5+Release-5.7
+LogInit: Command Line: -AUTH_LOGIN=unused -AUTH_PASSWORD=fc826f73c7434509b6564265310950cf -AUTH_TYPE=exchangecode -epicapp=UE_5.7 -epicenv=Prod -EpicPortal -epicusername=sukim0625 -epicuserid=46891c453d694f01b9373961ba8a1d91 -epiclocale=ko -epicsandboxid=ue
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/
+LogInit: Allocator: Mimalloc
+LogInit: Installed Engine Build: 1
+LogInit: This binary is optimized with LTO: no, PGO: no, instrumented for PGO data collection: no
+LogDevObjectVersion: Number of dev versions registered: 36
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 20
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 49
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 225
+LogDevObjectVersion:   FortniteValkyrie (8DBC2C5B-54A7-43E0-A768-FCBB7DA29060): 8
+LogDevObjectVersion:   FortniteSeason (5B4C06B7-2463-4AF8-805B-BF70CDF5D0DD): 15
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 17
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 11
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   UE5-Main (697DD581-E64F-41AB-AA4A-51ECBEB7B628): 121
+LogDevObjectVersion:   UE5-Release (D89B5E42-24BD-4D46-8412-ACA8DF641779): 61
+LogDevObjectVersion:   UE5-SpecialProject (59DA5D52-1232-4948-B878-597870B8E98B): 9
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogDevObjectVersion:   Dev-NaniteResearch (30D58BE3-95EA-4282-A6E3-B159D8EBB06A): 1
+LogDevObjectVersion:   Dev-ComputeFramework (6304A3E7-0059-4F59-8CFC-21BD7721FD4E): 0
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC.
+LogInit: Object subsystem initialized
+LogConfig: Set CVar [[con.DebugEarlyDefault:1]]
+LogConfig: CVar [[con.DebugLateDefault:1]] deferred - dummy variable created
+LogConfig: CVar [[con.DebugLateCheat:1]] deferred - dummy variable created
+LogConfig: CVar [[LogNamedEventFilters:Frame *]] deferred - dummy variable created
+LogConfig: Set CVar [[r.setres:1280x720]]
+LogConfig: CVar [[framepro.ScopeMinTimeMicroseconds:10]] deferred - dummy variable created
+LogConfig: Set CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+LogConfig: CVar [[QualityLevelMapping:high]] deferred - dummy variable created
+LogConfig: CVar [[r.Occlusion.SingleRHIThreadStall:1]] deferred - dummy variable created
+LogConfig: Set CVar [[r.Nanite.Streaming.ReservedResources:1]]
+LogConfig: CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:32768]] deferred - dummy variable created
+LogConfig: CVar [[D3D12.Bindless.SamplerDescriptorHeapSize:2048]] deferred - dummy variable created
+LogConfig: Set CVar [[r.PSOPrecache.GlobalShaders:1]]
+LogConfig: Set CVar [[r.VRS.EnableSoftware:1]]
+LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.VSync:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [Engine]
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VisualizeCalibrationColorMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationColor.PPM_DefaultCalibrationColor]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VisualizeCalibrationGrayscaleMaterialPath:/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale.PPM_DefaultCalibrationGrayscale]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.GPUCrashDebugging:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[MaxSkinBones:(Default=65536,PerPlatform=(("Mobile", 256)))]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Shaders.RemoveUnusedInterpolators:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Shadow.DetectVertexShaderLayerAtRuntime:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate.RoughDiffuse:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate.SheenQuality:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate.ShadingQuality:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate.TileCoord8bits:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate.Glints:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate.ClosuresPerPixel:4]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Refraction.Blur:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.AllowStaticLighting:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.GenerateMeshDistanceFields:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.DynamicGlobalIlluminationMethod:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.ReflectionMethod:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.SkinCache.CompileShaders:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.RayTracing:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.RayTracing.RayTracingProxies.ProjectEnabled:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Substrate.ProjectGBufferFormat:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.Shadow.Virtual.Enable:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.DefaultFeature.LocalExposure.HighlightContrastScale:0.8]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[r.DefaultFeature.LocalExposure.ShadowContrastScale:0.8]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [Engine]
+[2026.06.29-02.19.53:864][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [Engine]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.AsyncLoadingThreadEnabled:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[s.MaxPackageSummarySize:16384]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[s.FlushStreamingOnExit:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__SoundBase]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__MaterialInterface]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[FixedBootOrder:/Script/Engine/Default__DeviceProfileManager]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [Engine]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.FlushStreamingOnGC:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.AllowParallelGC:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.CreateGCClusters:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.MinGCClusterSize:5]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.AssetClustreringEnabled:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.ActorClusteringEnabled:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.VerifyUObjectsAreNotFGCObjects:0]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Set CVar [[gc.GarbageEliminationEnabled:1]]
+[2026.06.29-02.19.53:864][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [Engine]
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Average",ToolTip="Simulates average internet conditions")]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="Bad",ToolTip="Simulates laggy internet conditions")]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[NetworkEmulationProfiles:(ProfileName="BufferBloat",ToolTip="Simulates a connection affected by buffer bloat (in and out)")]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [Engine]
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[DefaultASTCQualityBySpeed:2]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[DefaultASTCQualityBySize:3]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[DefaultASTCQualityBySizeHQ:4]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:WidgetBlueprint]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GroupActor]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MetaData]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ObjectRedirector]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NavMeshRenderingComponent]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ReflectionCaptureComponent]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:TextRenderComponent]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:Font]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:MaterialExpression]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraEmitter]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:NiagaraScript]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleEmitter]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleLODLevel]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:ParticleModule]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SubUVAnimation]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:SoundNode]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:GameplayEffectUIData]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedServer:AmbientSound]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:WidgetBlueprint]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:GroupActor]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:MetaData]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:ObjectRedirector]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[ClassesExcludedOnDedicatedClient:InterpCurveEdSetup]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.AllowStaticLighting]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.MaterialEditor.LWCTruncateMode]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.VelocityOutputPass]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.SelectiveBasePassOutputs]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.DBuffer]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.Mobile.DBuffer]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Symbols]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.GenerateSymbols]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.WriteSymbols]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.AllowUniqueSymbols]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.ExtraData]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.Shaders.Optimize]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.CompileShadersForDevelopment]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.MobileHDR]] deferred - dummy variable created
+[2026.06.29-02.19.53:864][  0]LogConfig: CVar [[VersionedIntRValues:r.UsePreExposure]] deferred - dummy variable created
+[2026.06.29-02.19.53:866][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resx="1920"
+[2026.06.29-02.19.53:866][  0]LogCsvProfiler: Display: Metadata set : systemresolution.resy="1080"
+[2026.06.29-02.19.53:866][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [Scalability]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.SkeletalMeshLODBias:0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.ViewDistanceScale:1.0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [Scalability]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.FXAA.Quality:4]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TemporalAA.Quality:2]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TSR.History.R11G11B10:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TSR.History.ScreenPercentage:200]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TSR.History.UpdateQuality:3]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TSR.ShadingRejection.Flickering:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TSR.RejectionAntiAliasingQuality:2]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TSR.ReprojectionField:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.TSR.Resurrection:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [Scalability]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.LightFunctionQuality:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.ShadowQuality:5]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.MaxResolution:2048]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.DistanceFieldShadowing:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.VolumetricFog:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.CapsuleShadows:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.MaxPhysicalPages:4096]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectional:-1.5]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving:-1.5]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocal:0.0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.ResolutionLodBiasLocalMoving:1.0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountDirectional:8]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayDirectional:4]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.RayCountLocal:8]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.SMRT.SamplesPerRayLocal:4]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Shadow.Virtual.MarkCoarsePagesLocal:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Applying CVar settings from Section [GlobalIlluminationQuality@3] File [Scalability]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.DistanceFieldAO:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.SkylightIntensityMultiplier:1.0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.AOQuality:2]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.DiffuseIndirect.Allow:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.LumenScene.DirectLighting.MaxLightsPerTile:8]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.LumenScene.DirectLighting.UpdateFactor:32]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.UpdateFactor:64]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.ProbeSpacing:4]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.LumenScene.Radiosity.HemisphereProbeResolution:4]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.TraceMeshSDFs.Allow:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution:32]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.RadianceCache.NumProbesToTraceBudget:100]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.DownsampleFactor:16]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.NumAdaptiveProbes:8]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TracingOctahedronResolution:8]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.IrradianceFormat:0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.StochasticInterpolation:0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.FullResolutionJitterWidth:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.TwoSidedFoliageBackfaceDiffuse:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ScreenTraces.HZBTraversal.FullResDepth:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.HZB:0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.ForegroundSampleRejectPower:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.GridPixelSize:32]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TraceFromVolume:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.TracingOctahedronResolution:3]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.ProbeResolution:8]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyVolume.RadianceCache.NumProbesToTraceBudget:70]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.RayTracing.Scene.BuildMode:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Applying CVar settings from Section [ReflectionQuality@3] File [Scalability]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.SSR.Quality:3]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.Reflections.Allow:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.Reflections.DownsampleFactor:1]]
+[2026.06.29-02.19.53:866][  0]LogConfig: Set CVar [[r.Lumen.Reflections.MaxRoughnessToTraceForFoliage:0.4]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Lumen.ScreenProbeGather.MaxRoughnessToEvaluateRoughSpecularForFoliage:0.8]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.NumSamples:5]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Lumen.Reflections.ScreenSpaceReconstruction.MinWeight:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Allow:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Lumen.TranslucencyReflections.FrontLayer.Enable:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [Scalability]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.MotionBlurQuality:4]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.MotionBlur.HalfResGather:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DepthOfFieldQuality:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.RenderTargetPoolMin:400]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.LensFlareQuality:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SceneColorFringeQuality:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.EyeAdaptationQuality:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.BloomQuality:5]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Bloom.ScreenPercentage:50.000]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.FastBlurThreshold:100]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Upscale.Quality:3]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.LightShaftQuality:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Filter.SizeScale:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Tonemapper.Quality:5]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Gather.ResolutionDivisor:2         ; lower gathering resolution]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [Scalability]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Streaming.MipBias:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Streaming.Boost:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.MaxAnisotropy:8]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.VT.MaxAnisotropy:8]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Streaming.PoolSize:1000]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [Scalability]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.TranslucencyLightingVolume.Dim:64]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.RefractionQuality:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SceneColorFormat:4]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.DetailMode:3]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.TranslucencyLightingVolume.Blur:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SSS.Scale:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SSS.SampleSet:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SSS.Quality:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SSS.HalfRes:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SSGI.Quality:3]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.ParticleLightQuality:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[fx.Niagara.QualityLevel:3]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.Refraction.OffsetQuality:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.DownsampleFactor:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.MaxStepCount:256]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.Shadows.Resolution:512]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.Shadows.Precision:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HeterogeneousVolumes.UseExistenceMask:0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [Scalability]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[foliage.DensityScale:1.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[grass.DensityScale:1.0]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [Scalability]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Set CVar [[r.AnisotropicMaterials:1]]
+[2026.06.29-02.19.53:867][  0]LogConfig: Applying CVar settings from Section [LandscapeQuality@3] File [Scalability]
+[2026.06.29-02.19.53:870][  0]LogRHI: Using Default RHI: D3D12
+[2026.06.29-02.19.53:870][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.06.29-02.19.53:870][  0]LogRHI: Loading RHI module D3D12RHI
+[2026.06.29-02.19.53:872][  0]LogD3D12RHI: Loading WinPixEventRuntime.dll for PIX profiling (from ../../../Engine/Binaries/ThirdParty/Windows/WinPixEventRuntime/x64).
+[2026.06.29-02.19.53:872][  0]LogRHI: Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+[2026.06.29-02.19.54:117][  0]LogD3D12RHI: Found D3D12 adapter 0: NVIDIA GeForce RTX 2060 (VendorId: 10de, DeviceId: 1f08, SubSysId: 152719da, Revision: 00a1
+[2026.06.29-02.19.54:117][  0]LogD3D12RHI:   Max supported Feature Level 12_2, shader model 6.7, binding tier 3, wave ops supported, atomic64 supported
+[2026.06.29-02.19.54:117][  0]LogD3D12RHI:   Adapter has 5954MB of dedicated video memory, 0MB of dedicated system memory, and 8163MB of shared system memory, 1 output[s], UMA:false
+[2026.06.29-02.19.54:117][  0]LogD3D12RHI:   Driver Version: 560.94 (internal:32.0.15.6094, unified:560.94)
+[2026.06.29-02.19.54:117][  0]LogD3D12RHI:      Driver Date: 8-14-2024
+[2026.06.29-02.19.54:122][  0]LogD3D12RHI: Found D3D12 adapter 1: Microsoft Basic Render Driver (VendorId: 1414, DeviceId: 008c, SubSysId: 0000, Revision: 0000
+[2026.06.29-02.19.54:122][  0]LogD3D12RHI:   Max supported Feature Level 12_1, shader model 6.2, binding tier 3, wave ops supported, atomic64 unsupported
+[2026.06.29-02.19.54:122][  0]LogD3D12RHI:   Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 8163MB of shared system memory, 0 output[s], UMA:true
+[2026.06.29-02.19.54:124][  0]LogD3D12RHI:   D3D10Warp Version: 10.0.19041.5794
+[2026.06.29-02.19.54:124][  0]LogD3D12RHI: DirectX Agility SDK runtime found.
+[2026.06.29-02.19.54:124][  0]LogD3D12RHI: Chosen D3D12 Adapter Id = 0
+[2026.06.29-02.19.54:124][  0]LogRHI: RHI D3D12 with Feature Level SM6 is supported and will be used.
+[2026.06.29-02.19.54:124][  0]LogInit: Selected Device Profile: [WindowsEditor]
+[2026.06.29-02.19.54:124][  0]LogHAL: Display: Platform has ~ 16 GB [17119432704 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.06.29-02.19.54:124][  0]LogDeviceProfileManager: Going up to parent DeviceProfile [Windows]
+[2026.06.29-02.19.54:124][  0]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.06.29-02.19.54:124][  0]LogDeviceProfileManager: Pushing Device Profile CVar: [[UI.SlateSDFText.RasterizationMode:Bitmap -> Msdf]]
+[2026.06.29-02.19.54:124][  0]LogDeviceProfileManager: Pushing Device Profile CVar: [[UI.SlateSDFText.ResolutionLevel:2 -> 2]]
+[2026.06.29-02.19.54:124][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.06.29-02.19.54:125][  0]LogConfig: Set CVar [[r.DumpShaderDebugInfo:2]]
+[2026.06.29-02.19.54:125][  0]LogConfig: Set CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.06.29-02.19.54:125][  0]LogConfig: Set CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2026.06.29-02.19.54:125][  0]LogConfig: Applying CVar settings from Section [Startup_Windows] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.06.29-02.19.54:125][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+[2026.06.29-02.19.54:125][  0]LogConfig: Set CVar [[WindowsApplication.UseWorkerThreadForRawInput:0]]
+[2026.06.29-02.19.54:125][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Work/MyProject4/Saved/Config/WindowsEditor/Editor.ini]
+[2026.06.29-02.19.54:125][  0]LogInit: Computer: DESKTOP-BFSU128
+[2026.06.29-02.19.54:125][  0]LogInit: User: user
+[2026.06.29-02.19.54:125][  0]LogInit: CPU Page size=4096, Cores=6
+[2026.06.29-02.19.54:125][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.06.29-02.19.54:125][  0]LogInit: Handheld Device: 0
+[2026.06.29-02.19.54:125][  0]LogMemory: Process is running as part of a Windows Job with separate resource limits
+[2026.06.29-02.19.54:125][  0]LogMemory: Memory total: Physical=15.9GB (16GB approx) Virtual=36.9GB
+[2026.06.29-02.19.54:125][  0]LogMemory: Platform Memory Stats for WindowsEditor
+[2026.06.29-02.19.54:125][  0]LogMemory: Process Physical Memory: 548.70 MB used, 566.01 MB peak
+[2026.06.29-02.19.54:125][  0]LogMemory: Process Virtual Memory: 525.94 MB used, 525.94 MB peak
+[2026.06.29-02.19.54:125][  0]LogMemory: Physical Memory: 14145.33 MB used,  2181.03 MB free, 16326.36 MB total
+[2026.06.29-02.19.54:125][  0]LogMemory: Virtual Memory: 29719.68 MB used,  8110.69 MB free, 37830.36 MB total
+[2026.06.29-02.19.54:125][  0]LogCsvProfiler: Display: Metadata set : extradevelopmentmemorymb="0"
+[2026.06.29-02.19.54:127][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.06.29-02.19.54:130][  0]LogSpline: Registered spline type: TypeId=0x54E3AD22, Impl=MultiSpline, Value=Vector
+[2026.06.29-02.19.54:130][  0]LogChaosDD: Chaos Debug Draw Startup
+[2026.06.29-02.19.54:130][  0]LogInit: Physics initialised using underlying interface: Chaos
+[2026.06.29-02.19.54:130][  0]LogInit: Overriding language with editor language configuration option (en).
+[2026.06.29-02.19.54:130][  0]LogInit: Using OS detected locale (ko-KR).
+[2026.06.29-02.19.54:140][  0]LogInit: Setting process to per monitor DPI aware
+[2026.06.29-02.19.54:653][  0]LogWindowsTextInputMethodSystem: Available input methods:
+[2026.06.29-02.19.54:653][  0]LogWindowsTextInputMethodSystem:   - 한국어(대한민국) - Microsoft 입력기 (TSF IME).
+[2026.06.29-02.19.54:653][  0]LogWindowsTextInputMethodSystem: Activated input method: 한국어(대한민국) - Microsoft 입력기 (TSF IME).
+[2026.06.29-02.19.54:658][  0]LogWindowsTouchpad: Display: CacheForceMaxTouchpadSensitivityMode SetTouchpadParameters
+[2026.06.29-02.19.54:661][  0]LogObj: Display: Attempting to load config data for Default__SlateThemeManager before the Class has been constructed/registered/linked (likely during module loading or early startup). This will result in the load silently failing and should be fixed.
+[2026.06.29-02.19.54:665][  0]LogSlate: New Slate User Created. Platform User Id 0, User Index 0, Is Virtual User: 0
+[2026.06.29-02.19.54:665][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.06.29-02.19.54:810][  0]LogRHI: Using Default RHI: D3D12
+[2026.06.29-02.19.54:810][  0]LogRHI: Using Highest Feature Level of D3D12: SM6
+[2026.06.29-02.19.54:811][  0]LogRHI: Loading RHI module D3D12RHI
+[2026.06.29-02.19.54:811][  0]LogRHI: Checking if RHI D3D12 with Feature Level SM6 is supported by your system.
+[2026.06.29-02.19.54:811][  0]LogRHI: RHI D3D12 with Feature Level SM6 is supported and will be used.
+[2026.06.29-02.19.54:811][  0]LogD3D12RHI: Integrated GPU (iGPU): false
+[2026.06.29-02.19.54:811][  0]LogD3D12RHI: Display: Creating D3D12 RHI with Max Feature Level SM6
+[2026.06.29-02.19.54:811][  0]LogWindows: Attached monitors:
+[2026.06.29-02.19.54:811][  0]LogWindows:     resolution: 1920x1080, work area: (0, 0) -> (1920, 1040), device: '\\.\DISPLAY1' [PRIMARY]
+[2026.06.29-02.19.54:811][  0]LogWindows: Found 1 attached monitors.
+[2026.06.29-02.19.54:811][  0]LogWindows: Gathering driver information using Windows Setup API
+[2026.06.29-02.19.54:812][  0]LogRHI: RHI Adapter Info:
+[2026.06.29-02.19.54:812][  0]LogRHI:             Name: NVIDIA GeForce RTX 2060
+[2026.06.29-02.19.54:812][  0]LogRHI:   Driver Version: 560.94 (internal:32.0.15.6094, unified:560.94)
+[2026.06.29-02.19.54:812][  0]LogRHI:      Driver Date: 8-14-2024
+[2026.06.29-02.19.54:812][  0]LogD3D12RHI:     GPU DeviceId: 0x1f08 (for the marketing name, search the web for "GPU Device Id")
+[2026.06.29-02.19.54:812][  0]LogD3D12RHI: InitD3DDevice: -D3DDebug = off -D3D12GPUValidation = off
+[2026.06.29-02.19.54:926][  0]LogNvidiaAftermath: Aftermath initialized
+[2026.06.29-02.19.54:926][  0]LogD3D12RHI: Emitting draw events for PIX profiling.
+[2026.06.29-02.19.55:002][  0]LogNvidiaAftermath: Aftermath enabled. Active feature flags: 
+[2026.06.29-02.19.55:002][  0]LogNvidiaAftermath:  - Feature: EnableResourceTracking
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device1 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device2 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device3 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device4 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device5 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device6 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device7 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device8 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device9 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device10 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device11 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: ID3D12Device12 is supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Bindless is supported. MaxNonSamplerDescriptors: 1000000, MaxSamplerDescriptors: 2048
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Stencil ref from pixel shader is not supported
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Raster order views are supported
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Wave Operations are supported (wave size: min=32 max=32).
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI:      Legacy Barriers Present in Build: Yes
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI:    Enhanced Barriers Present in Build: Yes
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI:      Enhanced Barriers Driver Support: Yes
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Preferred Barrier Implementation Type: Legacy
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI:         Chosen Barrier Implementation: D3D12LegacyBarriers
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: D3D12 ray tracing tier 1.1 and bindless resources are supported.
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Mesh shader tier 1.0 is supported
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: AtomicInt64OnTypedResource is supported
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: AtomicInt64OnGroupShared is supported
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: AtomicInt64OnDescriptorHeapResource is supported
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Shader Model 6.6 atomic64 is supported
+[2026.06.29-02.19.55:002][  0]LogD3D12RHI: Bindless is enabled (Configuration=RayTracing). Initializing allocators with 32768 Resource and 2048 Sampler descriptors
+[2026.06.29-02.19.55:076][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x00000290918C3B80)
+[2026.06.29-02.19.55:076][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x00000290918C3E40)
+[2026.06.29-02.19.55:077][  0]LogD3D12RHI: [GPUBreadCrumb] Successfully setup breadcrumb resource for DiagnosticBuffer (Queue: 0x00000290918C4100)
+[2026.06.29-02.19.55:077][  0]LogD3D12RHI: Display: Not using pipeline state disk cache per r.D3D12.PSO.DiskCache=0
+[2026.06.29-02.19.55:077][  0]LogD3D12RHI: Display: Not using driver-optimized pipeline state disk cache per r.D3D12.PSO.DriverOptimizedDiskCache=0
+[2026.06.29-02.19.55:241][  0]LogD3D12RHI: NVIDIA Shader Execution Reordering NOT supported!
+[2026.06.29-02.19.55:241][  0]LogD3D12RHI: NVIDIA Ray Tracing Cluster Operations not supported on this device
+[2026.06.29-02.19.55:241][  0]LogD3D12RHI: Warning: Batched command list execution is disabled for async queues due to known bugs in the current driver.
+[2026.06.29-02.19.55:241][  0]LogRHI: Texture pool is 3267 MB (70% of 4667 MB)
+[2026.06.29-02.19.55:241][  0]LogD3D12RHI: Async texture creation enabled
+[2026.06.29-02.19.55:241][  0]LogD3D12RHI: RHI has support for 64 bit atomics
+[2026.06.29-02.19.55:263][  0]LogVRS: Current RHI supports per-draw and screenspace Variable Rate Shading
+[2026.06.29-02.19.55:266][  0]LogCsvProfiler: Display: Metadata set : verbatimrhiname="D3D12"
+[2026.06.29-02.19.55:266][  0]LogCsvProfiler: Display: Metadata set : rhiname="D3D12"
+[2026.06.29-02.19.55:266][  0]LogCsvProfiler: Display: Metadata set : rhifeaturelevel="SM6"
+[2026.06.29-02.19.55:266][  0]LogCsvProfiler: Display: Metadata set : shaderplatform="PCD3D_SM6"
+[2026.06.29-02.19.55:266][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.06.29-02.19.55:268][  0]LogTurnkeySupport: Running Turnkey SDK detection: ' -ScriptsForProject="C:/Work/MyProject4/MyProject4.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Work/MyProject4/Intermediate/TurnkeyReport_0.log" -log="C:/Work/MyProject4/Intermediate/TurnkeyLog_0.log" -project="C:/Work/MyProject4/MyProject4.uproject"  -platform=all'
+[2026.06.29-02.19.55:268][  0]LogMonitoredProcess: Running Serialized UAT: [ cmd.exe /c ""C:/Program Files/Epic Games/UE_5.7/Engine/Build/BatchFiles/RunUAT.bat"  -ScriptsForProject="C:/Work/MyProject4/MyProject4.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Work/MyProject4/Intermediate/TurnkeyReport_0.log" -log="C:/Work/MyProject4/Intermediate/TurnkeyLog_0.log" -project="C:/Work/MyProject4/MyProject4.uproject"  -platform=all" ]
+[2026.06.29-02.19.55:283][  0]LogTextureFormatASTC: Display: ASTCEnc version 5.0.1 library loaded
+[2026.06.29-02.19.55:283][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatASTC
+[2026.06.29-02.19.55:283][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatDXT
+[2026.06.29-02.19.55:283][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatETC2
+[2026.06.29-02.19.55:283][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatIntelISPCTexComp
+[2026.06.29-02.19.55:283][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatUncompressed
+[2026.06.29-02.19.55:283][  0]LogTextureFormatOodle: Display: Oodle Texture TFO init; latest sdk version = 2.9.14
+[2026.06.29-02.19.55:283][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.14.dll
+[2026.06.29-02.19.55:283][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.5.dll
+[2026.06.29-02.19.55:284][  0]LogTextureFormatManager: Display: Loaded Base TextureFormat: TextureFormatOodle
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_OpenXR'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_OpenXRClient'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2026.06.29-02.19.55:327][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2026.06.29-02.19.55:343][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.06.29-02.19.55:343][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.06.29-02.19.55:361][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2026.06.29-02.19.55:361][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxEditor'
+[2026.06.29-02.19.55:361][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2026.06.29-02.19.55:361][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2026.06.29-02.19.55:379][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+[2026.06.29-02.19.55:379][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacEditor'
+[2026.06.29-02.19.55:379][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+[2026.06.29-02.19.55:379][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+[2026.06.29-02.19.55:397][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.06.29-02.19.55:397][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.06.29-02.19.55:416][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.06.29-02.19.55:416][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsEditor'
+[2026.06.29-02.19.55:416][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.06.29-02.19.55:416][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.06.29-02.19.55:416][  0]LogTargetPlatformManager: Display: Building Assets For WindowsEditor
+[2026.06.29-02.19.55:453][  0]LogTargetPlatformManager: Unable to find shader format SF_METAL_ES3_1_IOS from hinted modules, loading all potential format modules to find it
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager: Loaded format module MetalShaderFormat
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_ES3_1_IOS
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_SM5_IOS
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_ES3_1_TVOS
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_SM5_TVOS
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_SM5
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_SM6
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_SIM
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_METAL_ES3_1
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager: Loaded format module ShaderFormatD3D
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   PCD3D_SM6
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   PCD3D_SM5
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   PCD3D_ES31
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager: Loaded format module ShaderFormatOpenGL
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   GLSL_150_ES31
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   GLSL_ES3_1_ANDROID
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager: Loaded format module ShaderFormatVectorVM
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   VVM_1_0
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager: Loaded format module VulkanShaderFormat
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_VULKAN_SM5
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_VULKAN_ES31_ANDROID
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_VULKAN_ES31
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_VULKAN_SM5_ANDROID
+[2026.06.29-02.19.55:459][  0]LogTargetPlatformManager:   SF_VULKAN_SM6
+[2026.06.29-02.19.55:460][  0]LogRendererCore: Ray tracing is enabled (dynamic). Reason: r.RayTracing=1 and r.RayTracing.EnableOnDemand=1.
+[2026.06.29-02.19.55:460][  0]LogRendererCore: Ray tracing shaders are enabled.
+[2026.06.29-02.19.55:464][  0]LogDerivedDataCache: Display: Memory: Max Cache Size: -1 MB
+[2026.06.29-02.19.55:464][  0]LogDerivedDataCache: FDerivedDataBackendGraph: Pak pak cache file ../../../../../../Work/MyProject4/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.06.29-02.19.55:464][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchy Hierarchy.
+[2026.06.29-02.19.55:464][  0]LogDerivedDataCache: FDerivedDataBackendGraph: CompressedPak pak cache file ../../../../../../Work/MyProject4/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.06.29-02.19.55:464][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchy Hierarchy.
+[2026.06.29-02.19.55:838][  0]LogDerivedDataCache: Display: ../../../Engine/DerivedDataCache/Compressed.ddp: Opened pak cache for reading. (1729 MiB)
+[2026.06.29-02.19.55:838][  0]LogDerivedDataCache: FDerivedDataBackendGraph: EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.06.29-02.19.55:838][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchy Hierarchy.
+[2026.06.29-02.19.55:839][  0]LogZenServiceInstance: Found Zen config default=C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Data
+[2026.06.29-02.19.55:839][  0]LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+[2026.06.29-02.19.56:145][  0]LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+[2026.06.29-02.19.56:451][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/user/AppData/Local/UnrealEngine/5.7/Saved/Zen/zen.version', version: '5.7.6-202510061608-windows-x64-release-9a1ebb9'
+[2026.06.29-02.19.56:451][  0]LogZenServiceInstance: InTree version at 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zenserver.exe' is '5.7.6-202510061608-windows-x64-release-9a1ebb9'
+[2026.06.29-02.19.56:451][  0]LogZenServiceInstance: Display: Read zen version cache file from 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zen.version', version: '5.7.6-202510061608-windows-x64-release-9a1ebb9'
+[2026.06.29-02.19.56:451][  0]LogZenServiceInstance: Installed version at 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is '5.7.6-202510061608-windows-x64-release-9a1ebb9'
+[2026.06.29-02.19.56:451][  0]LogZenServiceInstance: Display: Installed service at 'C:/Users/user/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is up to date
+[2026.06.29-02.19.56:451][  0]LogZenServiceInstance: Found existing instance running on port 8558 matching our settings, no actions needed
+[2026.06.29-02.19.56:714][  0]LogTurnkeySupport: Completed SDK detection: ExitCode = 0
+[2026.06.29-02.19.57:163][  0]LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at http://[::1]:8558 status: OK!.
+[2026.06.29-02.19.57:163][  0]LogZenServiceInstance: Local ZenServer AutoLaunch initialization completed in 0.713 seconds
+[2026.06.29-02.19.57:169][  0]LogDerivedDataCache: Display: ZenLocal: Using ZenServer HTTP service at [::1] with namespace ue.ddc status: OK!.
+[2026.06.29-02.19.57:181][  0]LogDerivedDataCache: C:/Users/user/AppData/Local/UnrealEngine/Common/DerivedDataCache: Speed tests took 0.01 seconds.
+[2026.06.29-02.19.57:181][  0]LogDerivedDataCache: Display: C:/Users/user/AppData/Local/UnrealEngine/Common/DerivedDataCache: Performance: Latency=0.09ms. RandomReadSpeed=438.99MBs, RandomWriteSpeed=99.45MBs. Assigned SpeedClass 'Local'
+[2026.06.29-02.19.57:184][  0]LogDerivedDataCache: Local: Using data cache path C:/Users/user/AppData/Local/UnrealEngine/Common/DerivedDataCache: DeleteOnly
+[2026.06.29-02.19.57:184][  0]LogDerivedDataCache: ZenShared: Disabled because Host is set to 'None'
+[2026.06.29-02.19.57:184][  0]LogDerivedDataCache: Unable to find inner node ZenShared for hierarchy Hierarchy.
+[2026.06.29-02.19.57:184][  0]LogDerivedDataCache: Shared: Disabled because no path is configured.
+[2026.06.29-02.19.57:184][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchy Hierarchy.
+[2026.06.29-02.19.57:185][  0]LogDerivedDataCache: Cloud: Disabled because Host is set to 'None'
+[2026.06.29-02.19.57:185][  0]LogDerivedDataCache: Unable to find inner node Cloud for hierarchy Hierarchy.
+[2026.06.29-02.19.57:185][  0]LogShaderCompilers: Guid format shader working directory is 11 characters bigger than the processId version (../../../../../../Work/MyProject4/Intermediate/Shaders/WorkingDirectory/21900/).
+[2026.06.29-02.19.57:186][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/user/AppData/Local/Temp/UnrealShaderWorkingDir/364ABCD549D3C70F1757CB8E9CD069E7/'.
+[2026.06.29-02.19.57:186][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.06.29-02.19.57:186][  0]LogUbaHorde: Display: UBA/Horde Configuration [Uba.Provider.Horde]: Not Enabled
+[2026.06.29-02.19.57:186][  0]LogShaderCompilers: Display: No distributed shader compiler controller found
+[2026.06.29-02.19.57:186][  0]LogShaderCompilers: Display: Using 3 local workers for shader compilation
+[2026.06.29-02.19.57:188][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Work/MyProject4/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.06.29-02.19.57:189][  0]LogShaderCompilers: Display: Failed to delete old shader autogen file: ../../../../../../Work/MyProject4/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.06.29-02.19.57:189][  0]LogShaderCompilers: Display: Shader autogen file written: ../../../../../../Work/MyProject4/Intermediate/ShaderAutogen/PCD3D_SM6/AutogenShaderHeaders.ush
+[2026.06.29-02.20.01:250][  0]LogSlate: Using FreeType 2.10.0
+[2026.06.29-02.20.01:250][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.06.29-02.20.01:254][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png' error.
+[2026.06.29-02.20.01:254][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png]
+[2026.06.29-02.20.01:254][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png' error.
+[2026.06.29-02.20.01:254][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png]
+[2026.06.29-02.20.01:277][  0]LogAssetRegistry: FAssetRegistry took 0.0030 seconds to start up
+[2026.06.29-02.20.01:279][  0]LogEditorDomain: Display: EditorDomain is Disabled
+[2026.06.29-02.20.01:376][  0]LogAssetRegistry: Display: AssetDataGatherer spent 0.000s loading caches ../../../../../../Work/MyProject4/Intermediate/CachedAssetRegistry_*.bin.
+[2026.06.29-02.20.01:625][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64Editor not found.
+[2026.06.29-02.20.01:625][  0]LogDeviceProfileManager: Display: Deviceprofile LinuxArm64 not found.
+[2026.06.29-02.20.01:678][  0]LogDeviceProfileManager: Active device profile: [00000290E0C39880][00000290E0EB2800 82] WindowsEditor
+[2026.06.29-02.20.01:679][  0]LogCsvProfiler: Display: Metadata set : deviceprofile="WindowsEditor"
+[2026.06.29-02.20.01:682][  0]LogStreaming: Display: FlushAsyncLoading(1): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-02.20.01:684][  0]LogTextureEncodingSettings: Display: Texture Encode Speed: FinalIfAvailable (editor).
+[2026.06.29-02.20.01:684][  0]LogTextureEncodingSettings: Display: Oodle Texture Encode Speed settings: Fast: RDO Off Lambda=0, Effort=Normal Final: RDO Off Lambda=0, Effort=Normal
+[2026.06.29-02.20.01:684][  0]LogTextureEncodingSettings: Display: Shared linear texture encoding: Disabled
+[2026.06.29-02.20.01:692][  0]LogTurnkeySupport: Turnkey Platform: Android: (Status=Valid, MinAllowed_Sdk=r27c, MaxAllowed_Sdk=r28c, Current_Sdk=r27c, Allowed_AutoSdk=r27c, Current_AutoSdk=, Flags="InstalledSdk_ValidVersionExists, Support_FullSdk, Sdk_HasBestVersion")
+[2026.06.29-02.20.01:692][  0]LogTurnkeySupport: Turnkey Platform: Win64: (Status=Valid, MinAllowed_Sdk=10.0.19041.0, MaxAllowed_Sdk=10.9.99999.0, Current_Sdk=10.0.26100.0, Allowed_AutoSdk=10.0.22621.0, Current_AutoSdk=, Flags="InstalledSdk_ValidVersionExists")
+[2026.06.29-02.20.01:693][  0]LogTurnkeySupport: Running Turnkey device detection: ' -ScriptsForProject="C:/Work/MyProject4/MyProject4.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Work/MyProject4/Intermediate/TurnkeyReport_1.log" -log="C:/Work/MyProject4/Intermediate/TurnkeyLog_1.log" -project="C:/Work/MyProject4/MyProject4.uproject"  -Device=Win64@DESKTOP-BFSU128'
+[2026.06.29-02.20.01:693][  0]LogMonitoredProcess: Running Serialized UAT: [ cmd.exe /c ""C:/Program Files/Epic Games/UE_5.7/Engine/Build/BatchFiles/RunUAT.bat"  -ScriptsForProject="C:/Work/MyProject4/MyProject4.uproject" Turnkey -utf8output -WaitForUATMutex -command=VerifySdk -ReportFilename="C:/Work/MyProject4/Intermediate/TurnkeyReport_1.log" -log="C:/Work/MyProject4/Intermediate/TurnkeyLog_1.log" -project="C:/Work/MyProject4/MyProject4.uproject"  -Device=Win64@DESKTOP-BFSU128" -nocompile -nocompileuat ]
+[2026.06.29-02.20.01:718][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:719][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness because of a recursive sync load
+[2026.06.29-02.20.01:719][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:719][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:720][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec because of a recursive sync load
+[2026.06.29-02.20.01:720][  0]LogStreaming: Display: Flushing package /Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:720][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:724][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:725][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:725][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: WaitingForIo) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:728][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultLightFunctionMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultPostProcessMaterial because of a recursive sync load
+[2026.06.29-02.20.01:728][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultPostProcessMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.01:800][  0]LogMaterial: Display: Missing cached shadermap for DefaultPostProcessMaterial in PCD3D_SM6, Default, SM6, Editor (DDC key hash: 2a7005c2e8d3fb3967c9a5e44db5c9c8d0fe9ccb), compiling. 
+[2026.06.29-02.20.02:100][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultDeferredDecalMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultLightFunctionMaterial because of a recursive sync load
+[2026.06.29-02.20.02:100][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultLightFunctionMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.02:137][  0]LogMaterial: Display: Missing cached shadermap for DefaultLightFunctionMaterial in PCD3D_SM6, Default, SM6, Editor (DDC key hash: 348f0fa35b20e7587a09104e0f3c69def3e522b4), compiling. 
+[2026.06.29-02.20.02:774][  0]LogStreaming: Display: Package /Engine/EngineMaterials/WorldGridMaterial is adding a dynamic import to package /Engine/EngineMaterials/DefaultDeferredDecalMaterial because of a recursive sync load
+[2026.06.29-02.20.02:774][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/DefaultDeferredDecalMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/WorldGridMaterial (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.02:802][  0]LogMaterial: Display: Missing cached shadermap for DefaultDeferredDecalMaterial in PCD3D_SM6, Default, SM6, Editor (DDC key hash: ffe7a7389ae4371df5f0d0bde64dbb119f5afcbc), compiling. 
+[2026.06.29-02.20.03:227][  0]LogTurnkeySupport: Completed device detection: Code = 0
+[2026.06.29-02.20.03:508][  0]LogStreaming: Display: Package /Engine/EngineMaterials/DefaultTextMaterialOpaque is adding a dynamic import to package /Engine/EngineMaterials/WorldGridMaterial because of a recursive sync load
+[2026.06.29-02.20.03:508][  0]LogStreaming: Display: Flushing package /Engine/EngineMaterials/WorldGridMaterial (state: DeferredPostLoad) recursively from another package /Engine/EngineMaterials/DefaultTextMaterialOpaque (state: CreateLinkerLoadExports) will result in a partially loaded package to avoid a deadlock.
+[2026.06.29-02.20.03:742][  0]LogMaterial: Display: Missing cached shadermap for WorldGridMaterial in PCD3D_SM6, Default, SM6, Editor (DDC key hash: 5d44d9cdd271a04cbee1cbd0eb493b2898f3d7ff), compiling. Is special engine material.
+[2026.06.29-02.20.13:741][  0]LogMeshReduction: Display: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.06.29-02.20.13:741][  0]LogMeshReduction: Display: Using SkeletalMeshReduction for automatic skeletal mesh reduction
+[2026.06.29-02.20.13:741][  0]LogMeshReduction: Display: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.06.29-02.20.13:741][  0]LogMeshReduction: Display: No distributed automatic mesh merging module available
+[2026.06.29-02.20.13:741][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.06.29-02.20.14:244][  0]LogConfig: Applying CVar settings from Section [/Script/CQTest.CQTestSettings] File [Engine]
+[2026.06.29-02.20.14:292][  0]LogShaderCompilers: Display: Compiling shader autogen file: ../../../../../../Work/MyProject4/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.06.29-02.20.14:293][  0]LogShaderCompilers: Display: Failed to delete old shader autogen file: ../../../../../../Work/MyProject4/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.06.29-02.20.14:293][  0]LogShaderCompilers: Display: Shader autogen file written: ../../../../../../Work/MyProject4/Intermediate/ShaderAutogen/PCD3D_SM5/AutogenShaderHeaders.ush
+[2026.06.29-02.20.14:293][  0]LogVirtualization: Display: VirtualizationSystem name found in ini file: None
+[2026.06.29-02.20.14:293][  0]LogVirtualization: Display: FNullVirtualizationSystem mounted, virtualization will be disabled
+[2026.06.29-02.20.14:297][  0]LogLiveCoding: Display: Starting LiveCoding
+[2026.06.29-02.20.14:297][  0]LogLiveCoding: Display: LiveCodingConsole Arguments: UnrealEditor Win64 Development
+[2026.06.29-02.20.14:298][  0]LogLiveCoding: Display: First instance in process group "UE_MyProject4_0x5623a59a", spawning console
+[2026.06.29-02.20.14:301][  0]LogLiveCoding: Display: Waiting for server
+[2026.06.29-02.20.14:316][  0]LogSlate: Border
+[2026.06.29-02.20.14:316][  0]LogSlate: BreadcrumbButton
+[2026.06.29-02.20.14:316][  0]LogSlate: Brushes.Title
+[2026.06.29-02.20.14:316][  0]LogSlate: ColorPicker.ColorThemes
+[2026.06.29-02.20.14:316][  0]LogSlate: Default
+[2026.06.29-02.20.14:316][  0]LogSlate: Icons.Save
+[2026.06.29-02.20.14:316][  0]LogSlate: Icons.Toolbar.Settings
+[2026.06.29-02.20.14:316][  0]LogSlate: ListView
+[2026.06.29-02.20.14:316][  0]LogSlate: SoftwareCursor_CardinalCross
+[2026.06.29-02.20.14:316][  0]LogSlate: SoftwareCursor_Grab
+[2026.06.29-02.20.14:316][  0]LogSlate: TableView.DarkRow
+[2026.06.29-02.20.14:316][  0]LogSlate: TableView.Row
+[2026.06.29-02.20.14:316][  0]LogSlate: TreeView
+[2026.06.29-02.20.14:449][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize started...
+[2026.06.29-02.20.14:451][  0]LogWorldPartition: Display: FWorldPartitionClassDescRegistry::Initialize took 2.557 ms
+[2026.06.29-02.20.14:479][  0]LogInit: XR: Instanced Stereo Rendering is Disabled
+[2026.06.29-02.20.14:479][  0]LogInit: XR: MultiViewport is Disabled
+[2026.06.29-02.20.14:479][  0]LogInit: XR: Mobile Multiview is Disabled
+[2026.06.29-02.20.14:499][  0]LogTurnkeySupport: Turnkey Device: Win64@DESKTOP-BFSU128: (Name=DESKTOP-BFSU128, Type=Computer, Status=Valid, MinAllowed=10.0.19041.0, MaxAllowed=, Current=10.0.19045.0, Flags="Device_InstallSoftwareValid")
+[2026.06.29-02.20.14:511][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.06.29-02.20.14:638][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: D8EE530AFD194BE68000000000000B00 | Instance: DD45203D48FA8F9FAE7B1987285BFA0E (DESKTOP-BFSU128-21900).
+[2026.06.29-02.20.15:062][  0]LogMetaSound: Display: MetaSound Page Target Initialized to 'Default'
+[2026.06.29-02.20.15:062][  0]LogAudio: Display: Registering Engine Module Parameter Interfaces...
+[2026.06.29-02.20.15:067][  0]LogMetaSound: MetaSound Engine Initialized
+[2026.06.29-02.20.15:276][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.06.29-02.20.15:284][  0]LogUdpMessaging: Display: Work queue size set to 1024.
+[2026.06.29-02.20.15:284][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.06.29-02.20.15:284][  0]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:57446'.
+[2026.06.29-02.20.15:293][  0]LogUdpMessaging: Display: Added local interface '192.168.0.161' to multicast group '230.0.0.1:6666'
+[2026.06.29-02.20.15:293][  0]LogUdpMessaging: Display: Added local interface '127.0.0.1' to multicast group '230.0.0.1:6666'
+[2026.06.29-02.20.15:296][  0]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: No NPU adapter found with attributes (!GRAPHICS && (GENERIC_ML || CORE_COMPUTE)) (Windows 11 Version 24H2 or newer)!
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: Available graphics and compute adapters:
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: 0: NVIDIA GeForce RTX 2060 (Compute, Graphics)
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: 1: Microsoft Basic Render Driver (Compute, Graphics)
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: No NPU adapter found!
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: MakeRuntimeORTDml:
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT:   DirectML:  yes
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT:   RHI D3D12: yes
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT:   D3D12:     yes
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT:   NPU:       no
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: Interface availability:
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT:   GPU: yes
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT:   RDG: yes
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT:   NPU: no
+[2026.06.29-02.20.15:313][  0]LogNNERuntimeORT: No NPU adapter found with attributes (!GRAPHICS && (GENERIC_ML || CORE_COMPUTE)) (Windows 11 Version 24H2 or newer)!
+[2026.06.29-02.20.15:314][  0]LogNNERuntimeORT: Available graphics and compute adapters:
+[2026.06.29-02.20.15:314][  0]LogNNERuntimeORT: 0: NVIDIA GeForce RTX 2060 (Compute, Graphics)
+[2026.06.29-02.20.15:314][  0]LogNNERuntimeORT: 1: Microsoft Basic Render Driver (Compute, Graphics)
+[2026.06.29-02.20.15:314][  0]LogNNERuntimeORT: No NPU adapter found!
+[2026.06.29-02.20.15:353][  0]LogChaosVDEditor: [FChaosVDExtensionsManager::RegisterExtension] Registering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.06.29-02.20.15:353][  0]LogChaosVDEditor: [FChaosVDExtensionsManager::RegisterExtension] Registering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.06.29-02.20.15:362][  0]LogTimingProfiler: Initialize
+[2026.06.29-02.20.15:363][  0]LogTimingProfiler: OnSessionChanged
+[2026.06.29-02.20.15:363][  0]LoadingProfiler: Initialize
+[2026.06.29-02.20.15:363][  0]LoadingProfiler: OnSessionChanged
+[2026.06.29-02.20.15:363][  0]LogNetworkingProfiler: Initialize
+[2026.06.29-02.20.15:363][  0]LogNetworkingProfiler: OnSessionChanged
+[2026.06.29-02.20.15:363][  0]LogMemoryProfiler: Initialize
+[2026.06.29-02.20.15:363][  0]LogMemoryProfiler: OnSessionChanged
+[2026.06.29-02.20.15:384][  0]LogLiveCoding: Display: Successfully initialized, removing startup thread
+[2026.06.29-02.20.15:598][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.06.29-02.20.15:606][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.06.29-02.20.15:606][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.06.29-02.20.15:667][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Plugins/Animation/EaseCurveTool/Resources/Common/ButtonHoverHint.png' error.
+[2026.06.29-02.20.15:667][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Animation/EaseCurveTool/Resources/Common/ButtonHoverHint.png] file: [../../../Engine/Plugins/Animation/EaseCurveTool/Resources/Common/ButtonHoverHint.png]
+[2026.06.29-02.20.15:693][  0]SourceControl: Revision control is disabled
+[2026.06.29-02.20.15:709][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/./Editor/Slate/Icons/doc_16x.png' error.
+[2026.06.29-02.20.15:709][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/./Editor/Slate/Icons/doc_16x.png] file: [../../../Engine/Content/Slate/./Editor/Slate/Icons/doc_16x.png]
+[2026.06.29-02.20.15:709][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/Common/ButtonHoverHint.png' error.
+[2026.06.29-02.20.15:709][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png] file: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png]
+[2026.06.29-02.20.15:719][  0]SourceControl: Revision control is disabled
+[2026.06.29-02.20.15:868][  0]LogConfig: Applying CVar settings from Section [/Script/NNEDenoiser.NNEDenoiserSettings] File [Engine]
+[2026.06.29-02.20.15:905][  0]LogCollectionManager: Loaded 0 collections in 0.003794 seconds
+[2026.06.29-02.20.15:907][  0]LogFileCache: Scanning file cache for directory 'C:/Work/MyProject4/Saved/Collections/' took 0.00s
+[2026.06.29-02.20.15:910][  0]LogFileCache: Scanning file cache for directory 'C:/Work/MyProject4/Content/Developers/user/Collections/' took 0.00s
+[2026.06.29-02.20.15:914][  0]LogFileCache: Scanning file cache for directory 'C:/Work/MyProject4/Content/Collections/' took 0.00s
+[2026.06.29-02.20.15:949][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png' error.
+[2026.06.29-02.20.15:949][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_24x.png]
+[2026.06.29-02.20.15:949][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png' error.
+[2026.06.29-02.20.15:949][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png] file: [../../../Engine/Platforms/VisionOS/Content/Editor/Slate/Launcher/Platform_VisionOS_128x.png]
+[2026.06.29-02.20.16:014][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Plugins/Animation/EaseCurveTool/Resources/Common/ButtonHoverHint.png' error.
+[2026.06.29-02.20.16:014][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Plugins/Animation/EaseCurveTool/Resources/Common/ButtonHoverHint.png] file: [../../../Engine/Plugins/Animation/EaseCurveTool/Resources/Common/ButtonHoverHint.png]
+[2026.06.29-02.20.16:014][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/./Editor/Slate/Icons/doc_16x.png' error.
+[2026.06.29-02.20.16:014][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/./Editor/Slate/Icons/doc_16x.png] file: [../../../Engine/Content/Slate/./Editor/Slate/Icons/doc_16x.png]
+[2026.06.29-02.20.16:014][  0]LogStreaming: Warning: Failed to read file '../../../Engine/Content/Slate/Common/ButtonHoverHint.png' error.
+[2026.06.29-02.20.16:014][  0]LogSlate: Could not load file for Slate resource: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png] file: [../../../Engine/Content/Slate/Common/ButtonHoverHint.png]
+[2026.06.29-02.20.16:026][  0]LogEOSSDK: LogEOS: [Boot] EOSSDK Version 1.19.0.3-49960398 booting at 2026-06-29T02:20:16.026Z using C
+[2026.06.29-02.20.16:027][  0]LogEOSSDK: LogEOS: [Boot] EOSSDK Platform Configuration win64-dynamic-x86_64
+[2026.06.29-02.20.16:027][  0]LogEOSSDK: LogEOS: [Boot] EOSSDK Platform Properties [OS=Windows/10.0.19041.5915.64bit, ClientId=xyza7891REBVsEqSJRRNXmlS7EQHM459, ProductId=86f32f1151354e7cb39c12f8ab2c22a3, SandboxId=a01927f7421a4d4995673fe30ef46945, DeploymentId=a652a72ea1664dcab3a467891eea5f30, ProductName=MyProject4, ProductVersion=++UE5+Release-5.7-CL-51494982, IsServer=false, Flags=DisableOverlay]
+[2026.06.29-02.20.16:027][  0]LogEOSSDK: LogEOSAnalytics: Start Session (User: ...)
+[2026.06.29-02.20.16:027][  0]LogEOSSDK: LogEOSOverlay: Overlay will not load, because it was explicitly disabled when creating the platform
+[2026.06.29-02.20.16:033][  0]LogEOSSDK: LogEOSAntiCheat: [AntiCheatClient] Anti-cheat client not available. Verify that the game was started using the anti-cheat bootstrapper if you intend to use it.
+[2026.06.29-02.20.16:033][  0]LogEOSSDK: LogEOS: SetApplicationStatus - OldStatus: EOS_AS_Foreground, NewStatus: EOS_AS_Foreground, Current Time: 0001.01.01-00.00.00
+[2026.06.29-02.20.16:033][  0]LogEOSSDK: LogEOS: SetNetworkStatus - OldStatus: EOS_NS_Online, NewStatus: EOS_NS_Online
+[2026.06.29-02.20.16:033][  0]LogEOSSDK: LogEOS: Updating Platform SDK Config, Time: 0.000055
+[2026.06.29-02.20.16:033][  0]LogFab: Plugin initialized. VersionName: 0.0.10 (Version: 10) - Engine Version 5.7.4-51494982+++UE5+Release-5.7
+[2026.06.29-02.20.16:041][  0]LogWindows: Failed to load 'Wintab32.dll' (GetLastError=126)
+[2026.06.29-02.20.16:041][  0]LogWindows: File 'Wintab32.dll' does not exist
+[2026.06.29-02.20.16:041][  0]LogStylusInput: Wintab driver is not available; Wintab interface will be not be initialized.
+[2026.06.29-02.20.16:122][  0]LogUObjectArray: 43732 objects as part of root set at end of initial load.
+[2026.06.29-02.20.16:122][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.06.29-02.20.16:380][  0]LogEngine: Initializing Engine...
+[2026.06.29-02.20.16:490][  0]LogTedsSettings: UTedsSettingsEditorSubsystem::Initialize
+[2026.06.29-02.20.16:786][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.11.dll
+[2026.06.29-02.20.16:801][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.12.dll
+[2026.06.29-02.20.16:815][  0]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled
+[2026.06.29-02.20.16:836][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.06.29-02.20.16:836][  0]LogInit: Texture streaming: Enabled
+[2026.06.29-02.20.16:845][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::StartSession ( APIServer = https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data. AppVersion = 5.7.4-51494982+++UE5+Release-5.7 )
+[2026.06.29-02.20.16:852][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.06.29-02.20.16:857][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.06.29-02.20.16:858][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.06.29-02.20.16:859][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.06.29-02.20.16:859][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.06.29-02.20.16:859][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.06.29-02.20.16:859][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.06.29-02.20.16:859][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.06.29-02.20.16:859][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.06.29-02.20.16:859][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.06.29-02.20.16:859][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.06.29-02.20.16:859][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.06.29-02.20.16:859][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.06.29-02.20.16:859][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.06.29-02.20.16:859][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.06.29-02.20.16:859][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.06.29-02.20.16:864][  0]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.06.29-02.20.16:874][  0]LogAudioMixer: Display: Using Audio Hardware Device Unknown
+[2026.06.29-02.20.16:875][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.06.29-02.20.16:876][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.06.29-02.20.16:876][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.06.29-02.20.16:876][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2026.06.29-02.20.16:876][  0]LogAudioMixer: Display: StartRunningNullDevice() called, InstanceID=1
+[2026.06.29-02.20.16:876][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.06.29-02.20.16:876][  0]LogAudioMixer: Display: FMixerNullCallback: Simulating a h/w device callback at [21ms], ThreadID=8908
+[2026.06.29-02.20.16:876][  0]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected. InstanceID=1
+[2026.06.29-02.20.16:878][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.06.29-02.20.16:878][  0]LogInit: FAudioDevice initialized with ID 1.
+[2026.06.29-02.20.16:879][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.06.29-02.20.16:879][  0]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 1
+[2026.06.29-02.20.16:887][  0]LogCsvProfiler: Display: Metadata set : largeworldcoordinates="1"
+[2026.06.29-02.20.16:894][  0]LogInit: Undo buffer set to 256 MB
+[2026.06.29-02.20.16:894][  0]LogInit: Transaction tracking system initialized
+[2026.06.29-02.20.16:993][  0]LocalizationService: Localization service is disabled
+[2026.06.29-02.20.17:159][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.13.dll
+[2026.06.29-02.20.17:174][  0]LogFileCache: Scanning file cache for directory 'C:/Work/MyProject4/Content/' took 0.00s
+[2026.06.29-02.20.17:176][  0]LogContentValidation: Adding native validator /Script/DataValidation.DirtyFilesChangelistValidator
+[2026.06.29-02.20.17:176][  0]LogContentValidation: Adding native validator /Script/DataValidation.EditorValidator_Localization
+[2026.06.29-02.20.17:176][  0]LogContentValidation: Adding native validator /Script/DataValidation.EditorValidator_Material
+[2026.06.29-02.20.17:176][  0]LogContentValidation: Adding native validator /Script/DataValidation.PackageFileValidator
+[2026.06.29-02.20.17:176][  0]LogContentValidation: Adding native validator /Script/DataValidation.WorldPartitionChangelistValidator
+[2026.06.29-02.20.17:176][  0]LogContentValidation: Adding native validator /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.06.29-02.20.17:233][  0]LogPython: Python enabled via CVar 'Engine.Python.IsEnabledByDefault'
+[2026.06.29-02.20.17:233][  0]LogPython: Using Python 3.11.8
+[2026.06.29-02.20.17:267][  0]LogPython: Display: No pip-enabled plugins with python dependencies found, skipping
+[2026.06.29-02.20.17:753][  0]LogRenderer: Requested compilation of Path Tracing RTPSOs (4 permutations).
+[2026.06.29-02.20.17:802][  0]LogLevelSequenceEditor: LevelSequenceEditor subsystem initialized.
+[2026.06.29-02.20.17:976][  0]LogEditorDataStorage: Initializing
+[2026.06.29-02.20.17:992][  0]LogEditorDataStorage: Initialized
+[2026.06.29-02.20.17:998][  0]LogCore: Display: InsightsEditor module auto-connecting to local trace server...
+[2026.06.29-02.20.18:126][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.06.29-02.20.18:132][  0]SourceControl: Revision control is disabled
+[2026.06.29-02.20.18:132][  0]LogUnrealEdMisc: Loading editor; pre map load, took 25.415
+[2026.06.29-02.20.18:133][  0]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/OpenWorld.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.06.29-02.20.18:136][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.06.29-02.20.18:136][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.06.29-02.20.18:165][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.06.29-02.20.18:168][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.06.29-02.20.18:213][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_1'.
+[2026.06.29-02.20.18:213][  0]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled_1
+[2026.06.29-02.20.18:214][  0]LogWorldPartition: ULevel::OnLevelLoaded(Untitled_1)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2026.06.29-02.20.18:214][  0]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.06.29-02.20.18:214][  0]LogWorldPartition: UWorldPartition::Initialize : World = /Temp/Untitled_1.Untitled_1, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.06.29-02.20.18:700][  0]LogWorldPartition: Display: WorldPartition initialize took 485.865 ms
+[2026.06.29-02.20.18:930][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.06.29-02.20.18:949][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.60ms
+[2026.06.29-02.20.18:950][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.06.29-02.20.18:951][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 1.203ms to complete.
+[2026.06.29-02.20.18:972][  0]LogUnrealEdMisc: Total Editor Startup Time, took 26.256
+[2026.06.29-02.20.19:099][  0]LogWebBrowser: Loaded CEF3 version 128.4.13.3057 from C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138
+[2026.06.29-02.20.19:101][  0]LogCEFBrowser: CEF GPU acceleration enabled
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Enumerating Projects From Engine Ver: 5.7
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Looking for directories to scan from : C:/Users/user/AppData/Local/UnrealEngine/5.7/Saved/Config/WindowsEditor
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Searching for previously created project directories...
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found directory: "C:/Users/user/Desktop"
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found directory: "C:/Users/user/Desktop/20222293"
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found directory: "C:/Work"
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/Factory 5.7/Factory.uproject",LastOpenTime=2026.06.12-08.44.42)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/WebAPIStudy02/WebAPIStudy02.uproject",LastOpenTime=2026.06.16-00.10.39)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/L0612/L0612.uproject",LastOpenTime=2026.06.18-04.10.48)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/L20260612_NetSample-main/L20260612_NetSample.uproject",LastOpenTime=2026.06.19-03.46.01)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/WebAPIStudy/WebAPIStudy.uproject",LastOpenTime=2026.06.23-00.05.54)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/Factory/Factory.uproject",LastOpenTime=2026.06.24-01.14.12)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/Engin3D/Engin3D.uproject",LastOpenTime=2026.06.26-00.56.34)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/MyProject2/MyProject2.uproject",LastOpenTime=2026.06.26-08.07.19)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/MyProject3/MyProject3.uproject",LastOpenTime=2026.06.29-00.02.30)" in recently opened files
+[2026.06.29-02.20.19:273][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/MyProject4/MyProject4.uproject",LastOpenTime=2026.06.29-02.20.16)" in recently opened files
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/Engin3D/Engin3D.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/Factory/Factory.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/L2026011_AISample-main/AISample.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/L20260415/L20260415.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/L20260415_Object-main/L20260415_Object.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/L20260417/L20260417.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/L20260417_Reflection-main/L20260417_Reflection.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/L20260423/L20260423.uproject" in previously created project directory
+[2026.06.29-02.20.19:274][  0]LogDesktopPlatform: Found project "C:/Work/L20260424/L20260424.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/L20260604_TCP/L20260604_TCP.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/L20260612_NetSample-main/L20260612_NetSample.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/MyProject/MyProject.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/MyProject2/MyProject2.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/MyProject3/MyProject3.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/MyProject4/MyProject4.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/NetworkStudy/NetworkStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/NetworkStudy (2)/NetworkStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/NetWork_0513/NetworkStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/NetWork_20260513/NetWork_20260513.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/NNE_Test/NNE_Test.uproject" in previously created project directory
+[2026.06.29-02.20.19:275][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG/ProjectBG.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG (1)/ProjectBG.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG_CPP/ProjectBG_CPP.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG_CPP-main/ProjectBG_CPP.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG_CPP-main3/ProjectBG_CPP.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/SafetySimulation/SafetySimulation.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/SafetySimulation2/SafetySimulation2.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/TCPFlatBufferSample-main/TCPFlatBufferSample.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/U20260310/U20260310.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/UIProject-main/UIProject.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/UnrealStudy/UnrealStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/UnrealStudy2/UnrealStudy2.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/UnrealTest/UnrealTest.uproject" in previously created project directory
+[2026.06.29-02.20.19:276][  0]LogDesktopPlatform: Found project "C:/Work/WebAPIStudy/WebAPIStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:277][  0]LogDesktopPlatform: Found project "C:/Work/WebAPIStudy02/WebAPIStudy02.uproject" in previously created project directory
+[2026.06.29-02.20.19:277][  0]LogDesktopPlatform: Searching for projects in .uprojectdirs
+[2026.06.29-02.20.19:282][  0]LogProjectBrowser: Looking for projects...
+[2026.06.29-02.20.19:282][  0]LogProjectBrowser: Found Engine Installation "5.7"(C:/Program Files/Epic Games/UE_5.7)
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Enumerating Projects From Engine Ver: 5.7
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Looking for directories to scan from : C:/Users/user/AppData/Local/UnrealEngine/5.7/Saved/Config/WindowsEditor
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Searching for previously created project directories...
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found directory: "C:/Users/user/Desktop"
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found directory: "C:/Users/user/Desktop/20222293"
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found directory: "C:/Work"
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/Factory 5.7/Factory.uproject",LastOpenTime=2026.06.12-08.44.42)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/WebAPIStudy02/WebAPIStudy02.uproject",LastOpenTime=2026.06.16-00.10.39)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/L0612/L0612.uproject",LastOpenTime=2026.06.18-04.10.48)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/L20260612_NetSample-main/L20260612_NetSample.uproject",LastOpenTime=2026.06.19-03.46.01)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/WebAPIStudy/WebAPIStudy.uproject",LastOpenTime=2026.06.23-00.05.54)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/Factory/Factory.uproject",LastOpenTime=2026.06.24-01.14.12)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/Engin3D/Engin3D.uproject",LastOpenTime=2026.06.26-00.56.34)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/MyProject2/MyProject2.uproject",LastOpenTime=2026.06.26-08.07.19)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/MyProject3/MyProject3.uproject",LastOpenTime=2026.06.29-00.02.30)" in recently opened files
+[2026.06.29-02.20.19:282][  0]LogDesktopPlatform: Found project "(ProjectName="C:/Work/MyProject4/MyProject4.uproject",LastOpenTime=2026.06.29-02.20.16)" in recently opened files
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/Engin3D/Engin3D.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/Factory/Factory.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/L2026011_AISample-main/AISample.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/L20260415/L20260415.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/L20260415_Object-main/L20260415_Object.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/L20260417/L20260417.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/L20260417_Reflection-main/L20260417_Reflection.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/L20260423/L20260423.uproject" in previously created project directory
+[2026.06.29-02.20.19:283][  0]LogDesktopPlatform: Found project "C:/Work/L20260424/L20260424.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/L20260604_TCP/L20260604_TCP.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/L20260612_NetSample-main/L20260612_NetSample.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/MyProject/MyProject.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/MyProject2/MyProject2.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/MyProject3/MyProject3.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/MyProject4/MyProject4.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/NetworkStudy/NetworkStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/NetworkStudy (2)/NetworkStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:284][  0]LogDesktopPlatform: Found project "C:/Work/NetWork_0513/NetworkStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/NetWork_20260513/NetWork_20260513.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/NNE_Test/NNE_Test.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG/ProjectBG.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG (1)/ProjectBG.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG_CPP/ProjectBG_CPP.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG_CPP-main/ProjectBG_CPP.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/ProjectBG_CPP-main3/ProjectBG_CPP.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/SafetySimulation/SafetySimulation.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/SafetySimulation2/SafetySimulation2.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/TCPFlatBufferSample-main/TCPFlatBufferSample.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/U20260310/U20260310.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/UIProject-main/UIProject.uproject" in previously created project directory
+[2026.06.29-02.20.19:285][  0]LogDesktopPlatform: Found project "C:/Work/UnrealStudy/UnrealStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:286][  0]LogDesktopPlatform: Found project "C:/Work/UnrealStudy2/UnrealStudy2.uproject" in previously created project directory
+[2026.06.29-02.20.19:286][  0]LogDesktopPlatform: Found project "C:/Work/UnrealTest/UnrealTest.uproject" in previously created project directory
+[2026.06.29-02.20.19:286][  0]LogDesktopPlatform: Found project "C:/Work/WebAPIStudy/WebAPIStudy.uproject" in previously created project directory
+[2026.06.29-02.20.19:286][  0]LogDesktopPlatform: Found project "C:/Work/WebAPIStudy02/WebAPIStudy02.uproject" in previously created project directory
+[2026.06.29-02.20.19:286][  0]LogDesktopPlatform: Searching for projects in .uprojectdirs
+[2026.06.29-02.20.19:286][  0]LogProjectBrowser: Enumerating Launcher Sample Projects...
+[2026.06.29-02.20.19:301][  0]LogPlacementMode: Display: The Asset Registry is not yet fully loaded so some placeable classes might be missing.
+[2026.06.29-02.20.19:443][  0]LogSlate: The tab "Unknown" attempted to spawn in layout 'LevelEditor_Layout_v1.8' but failed for some reason. It will not be displayed.
+[2026.06.29-02.20.19:584][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.06.29-02.20.19:686][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.06.29-02.20.19:789][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.06.29-02.20.19:894][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.06.29-02.20.19:962][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:962][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_FirstPerson.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:962][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:963][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_FirstPersonBP.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:963][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:963][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_HandheldARBP.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:964][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:964][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_ThirdPerson.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:964][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:965][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_ThirdPersonBP.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:965][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:965][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_TopDown.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:965][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:966][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_TopDownBP.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:966][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:966][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_VehicleAdvBP.upack', mount point: 'root:/'
+[2026.06.29-02.20.19:966][  0]LogPakFile: Initializing PakPlatformFile
+[2026.06.29-02.20.19:967][  0]LogPakFile: Display: Mounted Pak file 'C:/Program Files/Epic Games/UE_5.7/FeaturePacks/TP_VirtualRealityBP.upack', mount point: 'root:/'
+[2026.06.29-02.20.20:321][  0]LogToolMenus: Warning: Menu section not found: 'Compile' for insert: 'EditorPerf'
+[2026.06.29-02.20.20:355][  0]LogSlate: Took 0.000211 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.06.29-02.20.20:366][  0]LogSlate: Took 0.006379 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.06.29-02.20.20:373][  0]LogSlate: Took 0.006525 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.06.29-02.20.20:597][  0]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.06.29-02.20.21:144][  0]LogStall: Startup...
+[2026.06.29-02.20.21:147][  0]LogStall: Startup complete.
+[2026.06.29-02.20.21:151][  0]LogLoad: (Engine Initialization) Total time: 28.43 seconds
+[2026.06.29-02.20.22:275][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.06.29-02.20.22:275][  0]LogCsvProfiler: Display: Metadata set : streamingpoolsizemb="1000"
+[2026.06.29-02.20.22:300][  0]LogHttp: Warning: HTTP request timed out after 3.00 seconds URL=https://www.google.com/generate_204
+[2026.06.29-02.20.22:785][  0]LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+[2026.06.29-02.20.23:394][  0]LogZenServiceInstance: Display: Launching zen utility 'C:/Program Files/Epic Games/UE_5.7/Engine/Binaries/Win64/zen.exe service status'.
+[2026.06.29-02.20.23:886][  0]LogAutomationController: Ignoring very large delta of 19527795.11 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.06.29-02.20.23:889][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.06.29-02.20.23:899][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.7/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... started...
+[2026.06.29-02.20.24:811][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.7/Engine/Plugins/Animation/IKRig/Content/Python/init_unreal.py... took 913.147 ms
+[2026.06.29-02.20.24:916][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.7/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... started...
+[2026.06.29-02.20.25:325][  0]LogPython: registering <class 'ControlRigWorkflows.workflow_deformation_rig_preset.provider'>
+
+[2026.06.29-02.20.25:379][  0]LogPython: Display: Running start-up script C:/Program Files/Epic Games/UE_5.7/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... took 462.595 ms (total: 1.37 sec)
+[2026.06.29-02.20.26:122][  1]LogAutomationController: Ignoring very large delta of 2.24 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.06.29-02.20.26:391][  2]LogEOSSDK: LogEOS: SDK Config Platform Update Request Successful, Time: 10.102328
+[2026.06.29-02.20.26:429][  2]LogEOSSDK: LogEOSAnalytics: EOS SDK Analytics disabled for route [1].
+[2026.06.29-02.20.26:653][  2]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10.358545
+[2026.06.29-02.20.27:806][ 10]LogEOSSDK: LogEOSAnalytics: Start Session (User: ...)
+[2026.06.29-02.20.28:082][ 21]LogEOSSDK: LogEOS: SDK Config Product Update Request Successful, Time: 12.027067
+[2026.06.29-02.20.28:084][ 21]LogEOSSDK: LogEOS: SDK Config Data - Watermark: -1552307620
+[2026.06.29-02.20.28:084][ 21]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12.027067, Update Interval: 300.880768
+[2026.06.29-02.20.30:292][164]LogStreaming: Display: FlushAsyncLoading(472): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-02.20.30:386][164]LogSlate: Took 0.001573 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.06.29-02.20.32:013][164]LogSlate: Window 'New Level' being destroyed
+[2026.06.29-02.20.32:021][164]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/Template_Default.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.06.29-02.20.32:085][164]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.06.29-02.20.32:085][164]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.06.29-02.20.32:088][164]LogWorldPartition: UWorldPartition::Uninitialize : World = /Temp/Untitled_1.Untitled_1
+[2026.06.29-02.20.32:135][164]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.06.29-02.20.32:279][164]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2026.06.29-02.20.32:287][164]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_2'.
+[2026.06.29-02.20.32:287][164]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled_2
+[2026.06.29-02.20.32:389][164]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.06.29-02.20.32:410][164]LogUObjectHash: Compacting FUObjectHashTables data took   0.75ms
+[2026.06.29-02.20.32:411][164]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.06.29-02.20.32:411][164]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.213ms to complete.
+[2026.06.29-02.20.32:466][164]LogAutomationController: Ignoring very large delta of 2.21 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.06.29-02.20.32:481][165]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.06.29-02.20.38:219][628]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.06.29-02.20.38:298][628]LogContentBrowser: Creating deferred item: NewFolder
+[2026.06.29-02.20.38:299][628]LogSlate: Took 0.000860 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.06.29-02.20.38:338][630]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.06.29-02.20.39:069][695]LogContentBrowser: Attempting asset rename: NewFolder -> NewFolder
+[2026.06.29-02.20.39:070][695]LogContentBrowser: End creating deferred item NewFolder
+[2026.06.29-02.20.41:426][923]LogStreaming: Display: FlushAsyncLoading(475): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-02.20.47:231][923]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/user/Desktop/SERUM.fbx]
+[2026.06.29-02.20.51:772][923]LogInterchangeImport: Translation (FBXSDK) of SERUM.fbx in [0 min 4.522 s]
+[2026.06.29-02.20.58:408][923]LogSlate: Window 'Import Content' being destroyed
+[2026.06.29-02.20.58:438][923]LogInterchangeEngine: [Pending] Importing
+[2026.06.29-02.20.58:449][923]LogAssetRegistry: AssetRegistryGather time 48.9272s: AssetDataDiscovery 0.2043s, AssetDataGather 48.6062s, StoreResults 0.1167s. Wall time 57.1740s.
+	NumCachedDirectories 0. NumUncachedDirectories 1499. NumCachedFiles 0. NumUncachedFiles 7611.
+	BackgroundTickInterruptions 0.
+[2026.06.29-02.20.58:458][923]LogAssetRegistry: Display: Starting OnFilesLoaded.Broadcast
+[2026.06.29-02.20.58:472][923]LogPlacementMode: Display: The Asset Registry is done with its initial scan, the list of placeable classes has been updated.
+[2026.06.29-02.20.58:492][923]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000000 seconds (updated 0 objects)
+[2026.06.29-02.20.58:492][923]LogAssetRegistry: Display: Completed OnFilesLoaded.Broadcast: 0.311s
+[2026.06.29-02.20.58:494][923]LogSourceControl: Uncontrolled asset discovery started...
+[2026.06.29-02.20.58:543][923]LogAutomationController: Ignoring very large delta of 17.14 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.06.29-02.20.58:624][924]LogStreaming: Display: FlushAsyncLoading(521): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-02.20.58:833][925]LogSourceControl: Uncontrolled asset discovery finished in 0.339555 seconds (Found 7587 uncontrolled assets)
+[2026.06.29-02.20.58:860][925]LogStreaming: Display: FlushAsyncLoading(524): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-02.20.59:041][926]LogAssetRegistry: Display: Asset registry cache written as 66.8 MiB to ../../../../../../Work/MyProject4/Intermediate/CachedAssetRegistry_*.bin
+[2026.06.29-02.21.00:076][927]LogStreaming: Display: FlushAsyncLoading(525): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-02.21.00:495][930]LogStaticMesh: Display: Building static mesh SERUM (Required Memory Estimate: 346.230488 MB)...
+[2026.06.29-02.21.02:118][  6]LogStaticMesh: Adjacency [0.14s], tris: 212992, UVs 1
+[2026.06.29-02.21.02:559][ 53]LogStaticMesh: Clustering [0.44s]. Ratio: 1.016226
+[2026.06.29-02.21.02:588][ 56]LogStaticMesh: Leaves [0.03s]
+[2026.06.29-02.21.08:467][698]LogStaticMesh: Reduce [5.88s]
+[2026.06.29-02.21.08:861][741]LogStaticMesh: Fallback [0.39s], num tris: 4458
+[2026.06.29-02.21.09:057][762]LogStaticMesh: Fallback [0.20s], num tris: 2325
+[2026.06.29-02.21.09:174][775]LogStaticMesh: ConstrainClusters:
+[2026.06.29-02.21.09:174][775]LogStaticMesh:   Input: 3465 Clusters, 436421 Triangles and 286940 Vertices
+[2026.06.29-02.21.09:174][775]LogStaticMesh:   Output without splits: 3465 Clusters, 436421 Triangles and 297690 Vertices
+[2026.06.29-02.21.09:174][775]LogStaticMesh:   Output with splits: 3465 Clusters, 436421 Triangles and 297690 Vertices
+[2026.06.29-02.21.09:180][776]LogStaticMesh: Material Stats - Unique Materials: 3, Fast Path Clusters: 3465, Slow Path Clusters: 0, 1 Material: 3345, 2 Materials: 117, 3 Materials: 3, At Least 4 Materials: 0
+[2026.06.29-02.21.09:363][796]LogStaticMesh: WritePages:
+[2026.06.29-02.21.09:363][796]LogStaticMesh:   Root: GPU size: 31260 bytes. 1 Pages. 31260.000 bytes per page (95.398% utilization).
+[2026.06.29-02.21.09:363][796]LogStaticMesh:   Streaming: GPU size: 3049140 bytes. 24 Pages (23 with relative encoding). 127047.500 bytes per page (96.930% utilization).
+[2026.06.29-02.21.09:363][796]LogStaticMesh:   Page data disk size: 2731220 bytes. Fixup data size: 13245 bytes.
+[2026.06.29-02.21.09:363][796]LogStaticMesh:   Total GPU size: 3080400 bytes, Total disk size: 2744465 bytes.
+[2026.06.29-02.21.09:363][796]LogStaticMesh: Encode [0.31s]
+[2026.06.29-02.21.09:365][796]LogStaticMesh: NaniteBuild [7.39s]
+[2026.06.29-02.21.09:766][840]LogStaticMesh: Built static mesh [9.27s] /Game/NewFolder/SERUM.SERUM
+[2026.06.29-02.21.11:786][966]LogInterchangeImport: Imported (FBXSDK) of SERUM.fbx in [0 min 24.536 s]
+[2026.06.29-02.21.11:786][966]LogInterchangeImport: MeshPayload (FBXSDK) of SERUM.fbx, [1 212992 106626], in [0 min 0.893 s]
+[2026.06.29-02.21.11:798][966]LogInterchangeEngine: Display: Interchange import completed [C:/Users/user/Desktop/SERUM.fbx]
+[2026.06.29-02.21.11:819][966]LogInterchangeEngine: Warning: [C:/Users/user/Desktop/SERUM.fbx : 'SERUM', StaticMesh] No smoothing group information was found for this mesh 'Mesh' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.06.29-02.21.11:819][966]LogInterchangeEngine: Display: Import Done in 13.39446 seconds.
+[2026.06.29-02.21.11:819][966]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.06.29-02.21.11:819][966]LogInterchangeEngine: [Success] Import Done
+[2026.06.29-02.21.14:066][123]LogMeshUtilities: Finished distance field build in 1.4s - 35x28x91 sparse distance field, 0.1Mb total, 0.0Mb always loaded, 97% occupied, 0 triangles, SERUM
+[2026.06.29-02.21.17:306][379]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/NewFolder/SERUM.SERUM
+[2026.06.29-02.21.17:307][379]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/NewFolder/SERUM.SERUM
+[2026.06.29-02.21.17:308][379]LogActorFactory: Actor Factory spawned StaticMesh /Game/NewFolder/SERUM.SERUM as actor: StaticMeshActor /Temp/Untitled_2.Untitled_2:PersistentLevel.StaticMeshActor_1
+[2026.06.29-02.21.18:136][438]LogUObjectHash: Compacting FUObjectHashTables data took   0.71ms
+[2026.06.29-02.21.18:139][438]LogEditorActor: Deleted 0 Actors (0.032 secs)
+[2026.06.29-02.21.18:143][438]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/NewFolder/SERUM.SERUM
+[2026.06.29-02.21.18:143][438]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/NewFolder/SERUM.SERUM
+[2026.06.29-02.21.18:144][438]LogActorFactory: Actor Factory spawned StaticMesh /Game/NewFolder/SERUM.SERUM as actor: StaticMeshActor /Temp/Untitled_2.Untitled_2:PersistentLevel.StaticMeshActor_2
+[2026.06.29-02.21.21:923][709]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/NewFolder/SERUM.SERUM
+[2026.06.29-02.21.22:113][709]LogStreaming: Display: FlushAsyncLoading(526): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-02.21.28:468][835]LogAssetEditorSubsystem: Opening Asset editor for MaterialInstanceConstant /Game/NewFolder/Material_002.Material_002
+[2026.06.29-02.21.32:250][869]LogAssetEditorSubsystem: Opening Asset editor for Material /InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial
+[2026.06.29-02.21.33:129][869]MaterialEditorStats: Texture samplers: 0/16
+[2026.06.29-02.21.33:129][869]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(4)
+[2026.06.29-02.21.33:129][869]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.06.29-02.21.33:129][869]MaterialEditorStats: Shader Count: 0
+[2026.06.29-02.21.33:129][869]MaterialEditorStats: Preshaders: 9  (9 param fetches, 13 ops)
+[2026.06.29-02.21.33:139][869]LogSlate: Took 0.000946 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.06.29-02.21.34:216][894]MaterialEditorStats: Base pass shader: 225 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 8
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 5
+[2026.06.29-02.21.34:216][894]MaterialEditorStats: Base pass vertex shader: 153 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 5
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.06.29-02.21.34:216][894]MaterialEditorStats: Texture samplers: 5/16
+[2026.06.29-02.21.34:216][894]MaterialEditorStats: Texture Lookups (Est.): VS(3), PS(4)
+[2026.06.29-02.21.34:216][894]MaterialEditorStats: User interpolators: 2/4 Scalars (1/4 Vectors) (TexCoords: 2, Custom: 0)
+[2026.06.29-02.21.34:216][894]MaterialEditorStats: Shader Count: 7
+[2026.06.29-02.21.34:216][894]MaterialEditorStats: Preshaders: 9  (9 param fetches, 13 ops)
+[2026.06.29-02.21.39:752][ 15]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.06.29-02.21.39:752][ 15]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.06.29-02.21.39:870][ 15]LogUObjectHash: Compacting FUObjectHashTables data took   0.73ms
+[2026.06.29-02.21.41:260][ 58]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.06.29-02.21.46:394][ 58]LogUObjectHash: Compacting FUObjectHashTables data took   0.31ms
+[2026.06.29-02.21.46:425][ 58]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.06.29-02.21.46:425][ 58]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.06.29-02.21.46:453][ 58]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.06.29-02.21.46:472][ 58]LogAutomationController: Ignoring very large delta of 5.24 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.06.29-02.21.49:324][133]LogSlate: Window 'SERUM' being destroyed
+[2026.06.29-02.21.49:386][133]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.06.29-02.21.49:386][133]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.06.29-02.21.49:420][133]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.06.29-02.21.57:183][275]LogDerivedDataCache: C:/Users/user/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.001 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.06.29-02.22.47:203][423]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4F2113534F22D66D38C330A53F7D45D9 (192.168.0.101:55484)
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: ================================================
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Total job queries 2,556, among them cache hits 649 (25.39%), DDC hits 1,783 (69.76%), Duplicates 74 (2.90%)
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Tracking 1,833 distinct input hashes that result in 1,220 distinct outputs (66.56%)
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: RAM used: 13.28 MiB of 819.20 MiB budget. Usage: 1.62%
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Shaders Compiled: 50
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Jobs assigned 50, completed 50 (100%)
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Average time worker was idle: 4.32 s
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Time job spent in pending queue: average 0.43 s, longest 3.38 s
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Job execution time: average 1.98 s, max 4.65 s
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Job life time (pending + execution): average 2.41 s, max 4.94
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Shader code size: total 545.302 KiB, numShaders 54, average 10.098 KiB, min 2.777 KiB, max 27.246 KiB
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 14.02 s
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.01%
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Jobs were issued in 29 batches (only local compilation was used), average 1.72 jobs/batch
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Average processing rate: 3.57 jobs/sec
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Total thread time: 23.372 s
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Total thread preprocess time: 35.771 s
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Percentage time preprocessing: 153.05%
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Effective parallelization: 1.67 (times faster than compiling all shaders on one thread). Compare with number of workers: 2 - 0.833568
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 3.48 sec, max 3.48 sec, min 3.48 sec)
+[2026.06.29-02.23.21:685][526]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    5 times, average 0.87 sec, max 1.05 sec, min 0.65 sec)
+[2026.06.29-02.23.21:686][526]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    3 times, average 0.76 sec, max 0.91 sec, min 0.67 sec)
+[2026.06.29-02.23.21:686][526]LogShaderCompilers: Display:                         TBasePassCSFNoLightMapPolicySkylight (compiled    1 times, average 0.72 sec, max 0.72 sec, min 0.72 sec)
+[2026.06.29-02.23.21:686][526]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    3 times, average 0.65 sec, max 0.66 sec, min 0.64 sec)
+[2026.06.29-02.23.21:686][526]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.06.29-02.23.21:686][526]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 18.59% of total time (compiled    5 times, average 0.87 sec, max 1.05 sec, min 0.65 sec)
+[2026.06.29-02.23.21:686][526]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy - 14.90% of total time (compiled    1 times, average 3.48 sec, max 3.48 sec, min 3.48 sec)
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 13.37% of total time (compiled   10 times, average 0.31 sec, max 0.64 sec, min 0.23 sec)
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 9.79% of total time (compiled    3 times, average 0.76 sec, max 0.91 sec, min 0.67 sec)
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display:                                             FDebugViewModePS - 8.37% of total time (compiled    3 times, average 0.65 sec, max 0.66 sec, min 0.64 sec)
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: === Material stats ===
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: Materials Translated:    166
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: Material Total Translate Time: 0.14 s
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: Material Translation Only: 0.06 s (43%)
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.06.29-02.23.21:687][526]LogShaderCompilers: Display: ================================================
+[2026.06.29-02.25.29:388][909]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 313.363159
+[2026.06.29-02.25.30:391][912]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-02.25.30:391][912]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 314.029510, Update Interval: 326.384460
+[2026.06.29-02.30.30:817][812]LogUObjectHash: Compacting FUObjectHashTables data took   0.75ms
+[2026.06.29-02.30.30:819][812]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Temp/Untitled_2] ([1] browsable assets)...
+[2026.06.29-02.30.30:819][812]OBJ SavePackage: Finished generating thumbnails for package [/Temp/Untitled_2]
+[2026.06.29-02.30.30:819][812]Cmd: OBJ SAVEPACKAGE PACKAGE="/Temp/Untitled_2" FILE="../../../../../../Work/MyProject4/Saved/Autosaves/Temp/Untitled_2_Auto1.umap" SILENT=true AUTOSAVING=true KEEPDIRTY=false
+[2026.06.29-02.30.30:842][812]LogSavePackage: Moving output files for package: /Temp/Autosaves/Temp/Untitled_2_Auto1
+[2026.06.29-02.30.30:842][812]LogSavePackage: Moving '../../../../../../Work/MyProject4/Saved/Untitled_2_Auto1F3C3783E45F6145B2BE56C92AEE72C5C.tmp' to '../../../../../../Work/MyProject4/Saved/Autosaves/Temp/Untitled_2_Auto1.umap'
+[2026.06.29-02.30.30:842][812]LogFileHelpers: Editor autosave (incl. external actors) for '/Temp/Untitled_2' took 0.061
+[2026.06.29-02.30.30:842][812]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.061
+[2026.06.29-02.30.30:842][812]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NewFolder/Bottle_001] ([1] browsable assets)...
+[2026.06.29-02.30.31:084][812]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/NewFolder/Bottle_001.Bottle_001]
+[2026.06.29-02.30.31:084][812]OBJ SavePackage: Finished generating thumbnails for package [/Game/NewFolder/Bottle_001]
+[2026.06.29-02.30.31:084][812]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NewFolder/Bottle_001" FILE="../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/Bottle_001_Auto1.uasset" SILENT=false AUTOSAVING=true
+[2026.06.29-02.30.31:104][812]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/NewFolder/Bottle_001_Auto1
+[2026.06.29-02.30.31:104][812]LogSavePackage: Moving '../../../../../../Work/MyProject4/Saved/Bottle_001_Auto1EC83883E4857BC1AF56CF5AF33E61239.tmp' to '../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/Bottle_001_Auto1.uasset'
+[2026.06.29-02.30.31:104][812]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NewFolder/Material_002] ([1] browsable assets)...
+[2026.06.29-02.30.31:118][812]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/NewFolder/Material_002.Material_002]
+[2026.06.29-02.30.31:118][812]OBJ SavePackage: Finished generating thumbnails for package [/Game/NewFolder/Material_002]
+[2026.06.29-02.30.31:118][812]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NewFolder/Material_002" FILE="../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/Material_002_Auto1.uasset" SILENT=false AUTOSAVING=true
+[2026.06.29-02.30.31:127][812]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/NewFolder/Material_002_Auto1
+[2026.06.29-02.30.31:127][812]LogSavePackage: Moving '../../../../../../Work/MyProject4/Saved/Material_002_Auto181B11F374AF24EFEE349FFB3F0936A95.tmp' to '../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/Material_002_Auto1.uasset'
+[2026.06.29-02.30.31:128][812]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NewFolder/Rubber_001] ([1] browsable assets)...
+[2026.06.29-02.30.31:137][812]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/NewFolder/Rubber_001.Rubber_001]
+[2026.06.29-02.30.31:137][812]OBJ SavePackage: Finished generating thumbnails for package [/Game/NewFolder/Rubber_001]
+[2026.06.29-02.30.31:137][812]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NewFolder/Rubber_001" FILE="../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/Rubber_001_Auto1.uasset" SILENT=false AUTOSAVING=true
+[2026.06.29-02.30.31:174][812]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/NewFolder/Rubber_001_Auto1
+[2026.06.29-02.30.31:174][812]LogSavePackage: Moving '../../../../../../Work/MyProject4/Saved/Rubber_001_Auto10498A02E4B41E760D08D159521871E3E.tmp' to '../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/Rubber_001_Auto1.uasset'
+[2026.06.29-02.30.31:175][812]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/NewFolder/SERUM] ([1] browsable assets)...
+[2026.06.29-02.30.31:187][812]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/NewFolder/SERUM.SERUM]
+[2026.06.29-02.30.31:187][812]OBJ SavePackage: Finished generating thumbnails for package [/Game/NewFolder/SERUM]
+[2026.06.29-02.30.31:188][812]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NewFolder/SERUM" FILE="../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/SERUM_Auto1.uasset" SILENT=false AUTOSAVING=true
+[2026.06.29-02.30.31:403][812]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/NewFolder/SERUM_Auto1
+[2026.06.29-02.30.31:403][812]LogSavePackage: Moving '../../../../../../Work/MyProject4/Saved/SERUM_Auto13599C40349733C4F773610996DDC1C49.tmp' to '../../../../../../Work/MyProject4/Saved/Autosaves/Game/NewFolder/SERUM_Auto1.uasset'
+[2026.06.29-02.30.31:404][812]LogFileHelpers: Auto-saving content packages took 0.567
+[2026.06.29-02.30.59:359][896]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 643.343140
+[2026.06.29-02.31.00:369][899]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-02.31.00:370][899]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 644.010620, Update Interval: 325.104523
+[2026.06.29-02.36.32:733][894]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 976.723938
+[2026.06.29-02.36.34:067][898]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-02.36.34:067][898]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 977.726746, Update Interval: 345.052643
+[2026.06.29-02.42.27:230][954]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1331.228027
+[2026.06.29-02.42.28:232][957]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-02.42.28:232][957]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1331.895752, Update Interval: 345.742981
+[2026.06.29-02.48.36:982][224]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1700.985107
+[2026.06.29-02.48.37:981][227]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-02.48.37:981][227]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1701.651855, Update Interval: 344.871368
+[2026.06.29-02.49.11:504][328]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 990664764BCE2293F81045B4D3BFA611 (192.168.0.101:60714)
+[2026.06.29-02.49.40:327][414]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 990664764BCE2293F81045B4D3BFA611 (192.168.0.101:60714)
+[2026.06.29-02.52.51:401][142]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4F2113534F22D66D38C330A53F7D45D9 (192.168.0.101:55484)
+[2026.06.29-02.55.16:424][576]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2100.430908
+[2026.06.29-02.55.17:423][579]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-02.55.17:423][579]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2101.096680, Update Interval: 355.026703
+[2026.06.29-03.01.48:865][753]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2492.877197
+[2026.06.29-03.01.49:866][756]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-03.01.49:866][756]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2493.543701, Update Interval: 324.641266
+[2026.06.29-03.08.02:288][873]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2866.301758
+[2026.06.29-03.08.03:287][876]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-03.08.03:287][876]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2866.967285, Update Interval: 300.743439
+[2026.06.29-03.13.40:711][888]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3204.726074
+[2026.06.29-03.13.42:044][892]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.06.29-03.13.42:044][892]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3205.725342, Update Interval: 341.666931
+[2026.06.29-03.15.39:772][282]Cmd: DELETE
+[2026.06.29-03.15.39:773][282]Cmd: ACTOR DELETE
+[2026.06.29-03.15.39:892][282]LogEditorActor: Cannot delete component StaticMeshComponent /Temp/Untitled_2.Untitled_2:PersistentLevel.StaticMeshActor_2.StaticMeshComponent0: Can't delete non-instanced components or the scene root.
+[2026.06.29-03.15.42:483][467]Cmd: DELETE
+[2026.06.29-03.15.42:483][467]Cmd: ACTOR DELETE
+[2026.06.29-03.15.42:483][467]LogEditorActor: Cannot delete component StaticMeshComponent /Temp/Untitled_2.Untitled_2:PersistentLevel.StaticMeshActor_2.StaticMeshComponent0: Can't delete non-instanced components or the scene root.
+[2026.06.29-03.15.44:512][652]Cmd: DELETE
+[2026.06.29-03.15.44:512][652]Cmd: ACTOR DELETE
+[2026.06.29-03.15.44:513][652]LogEditorActor: Cannot delete component StaticMeshComponent /Temp/Untitled_2.Untitled_2:PersistentLevel.StaticMeshActor_2.StaticMeshComponent0: Can't delete non-instanced components or the scene root.
+[2026.06.29-03.15.47:851][906]Cmd: DELETE
+[2026.06.29-03.15.47:851][906]Cmd: ACTOR DELETE
+[2026.06.29-03.15.47:915][906]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.06.29-03.15.48:091][906]LogUObjectHash: Compacting FUObjectHashTables data took   2.44ms
+[2026.06.29-03.15.48:094][906]LogEditorActor: Deleted 1 Actors (0.243 secs)
+[2026.06.29-03.15.51:556][137]LogUObjectHash: Compacting FUObjectHashTables data took   1.07ms
+[2026.06.29-03.15.52:620][137]LogSlate: Window 'Delete Assets' being destroyed
+[2026.06.29-03.15.52:847][137]LogUObjectHash: Compacting FUObjectHashTables data took   0.63ms
+[2026.06.29-03.15.52:868][137]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2026.06.29-03.15.52:885][137]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.06.29-03.15.54:799][315]LogFab: Display: Logging in using persist
+[2026.06.29-03.15.55:458][343]LogEOSSDK: LogEOSAuth: UpdateUserAuthToken: User ClientId: xyz...459 AccountId: 468...d91 Access[Expires: 2026.06.29-05.15.55 Remaining: 7200.43] Refresh[Expires: 2026-12-26T00:03:57.988Z Remaining: 15540482.99] State: Valid
+[2026.06.29-03.15.55:466][344]LogEOSSDK: LogEOSAuth: UserAuthGenerated: Received FUserAuthToken
+[2026.06.29-03.15.55:736][374]LogEOSSDK: LogEOSMessaging: EpicConnectMessagingClient::CreateStompClient Creating Stomp Client with CorrelationId = EOS-oYKp8T1zZEu7RfmxyHBROQ-L-qNbBAyM0CDiFADAmN4pA
+[2026.06.29-03.15.55:747][374]LogEOSSDK: LogEOSAuth: UserAuthGenerated: Login complete: EOS_Success
+[2026.06.29-03.15.55:747][374]LogFab: Display: User logged in
+[2026.06.29-03.15.55:747][374]LogFab: Display: User client id: xyza7891REBVsEqSJRRNXmlS7EQHM459
+[2026.06.29-03.15.56:036][404]LogEOSSDK: Warning: LogEOS: Error response received from backend. ServiceName=[Friend], OperationName=[GetBlockList], Url=[<Redacted>], HttpStatus=[403], ErrorCode=[errors.com.epicgames.common.insufficient_scopes], NumericErrorCode=[1056], ErrorMessage=[Insufficient access scopes. Expected: [friends_list]], CorrId=[EOS-oYKp8T1zZEu7RfmxyHBROQ-7XBjhTGIrU2auNJnlpWEgA]
+[2026.06.29-03.15.57:725][572]LogWebBrowser: Closing browser during destruction, this may cause a later crash.
+[2026.06.29-03.15.57:726][572]LogWebBrowser: Deleting browser for Url=https://www.fab.com/plugins/ue5/.
+[2026.06.29-03.16.00:366][605]LogStreaming: Display: FlushAsyncLoading(532): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-03.16.00:424][605]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/user/Desktop/SERUM02.fbx]
+[2026.06.29-03.16.00:706][605]LogInterchangeImport: Translation (FBXSDK) of SERUM02.fbx in [0 min 0.267 s]
+[2026.06.29-03.16.12:524][605]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 990664764BCE2293F81045B4D3BFA611 (192.168.0.101:60714)
+[2026.06.29-03.16.17:544][605]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 990664764BCE2293F81045B4D3BFA611 (192.168.0.101:60714)
+[2026.06.29-03.16.27:558][605]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 990664764BCE2293F81045B4D3BFA611 (192.168.0.101:60714)
+[2026.06.29-03.16.44:934][605]LogSlate: Window 'Import Content' being destroyed
+[2026.06.29-03.16.44:964][605]LogInterchangeEngine: [Pending] Importing
+[2026.06.29-03.16.45:002][605]LogAutomationController: Ignoring very large delta of 46.91 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.06.29-03.16.45:089][606]LogStreaming: Display: FlushAsyncLoading(533): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-03.16.45:191][607]LogStreaming: Display: FlushAsyncLoading(536): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-03.16.45:272][608]LogStreaming: Display: FlushAsyncLoading(538): 1 QueuedPackages, 0 AsyncPackages
+[2026.06.29-03.16.46:575][725]LogStats: FPlatformStackWalk::StackWalkAndDump -  1.214 s
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: === Handled ensure: ===
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: 
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: Ensure condition failed: TextureTranslator  [File:D:\build\++UE5\Sync\Engine\Plugins\Interchange\Runtime\Source\Import\Private\Fbx\InterchangeFbxTranslator.cpp] [Line: 546] 
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: 
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: Stack: 
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: [Callstack] 0x00000290ff8af4f2 UnrealEditor-InterchangeImport.dll!UInterchangeFbxTranslator::GetTexturePayloadData() [D:\build\++UE5\Sync\Engine\Plugins\Interchange\Runtime\Source\Import\Private\Fbx\InterchangeFbxTranslator.cpp:546]
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: [Callstack] 0x00000290ff9e825f UnrealEditor-InterchangeImport.dll!UE::Interchange::Private::InterchangeTextureFactory::GetTexturePayload() [D:\build\++UE5\Sync\Engine\Plugins\Interchange\Runtime\Source\Import\Private\Texture\InterchangeTextureFactory.cpp:731]
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: [Callstack] 0x00000290ff9ee3ba UnrealEditor-InterchangeImport.dll!UInterchangeTextureFactory::ImportAsset_Async() [D:\build\++UE5\Sync\Engine\Plugins\Interchange\Runtime\Source\Import\Private\Texture\InterchangeTextureFactory.cpp:2063]
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa7a7874 UnrealEditor-InterchangeEngine.dll!`UE::Interchange::FTaskImportObject_Async::Execute'::`2'::<lambda_1>::operator()() [D:\build\++UE5\Sync\Engine\Source\Runtime\Interchange\Engine\Private\Tasks\InterchangeTaskImportObject.cpp:675]
+[2026.06.29-03.16.46:575][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa7b44a9 UnrealEditor-InterchangeEngine.dll!UE::Core::Private::Function::TFunctionRefCaller<`UE::Interchange::FTaskImportObject_Async::Execute'::`2'::<lambda_1>,UInterchangeFactoryBase::FImportAssetResult,UInterchangeFactoryBase::FImportAssetObjectParams &>::Call() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Templates\Function.h:296]
+[2026.06.29-03.16.46:576][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa7d5bb2 UnrealEditor-InterchangeEngine.dll!UE::Interchange::Private::InternalImportObjectStartup() [D:\build\++UE5\Sync\Engine\Source\Runtime\Interchange\Engine\Private\Tasks\InterchangeTaskImportObject.cpp:255]
+[2026.06.29-03.16.46:576][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa7bf214 UnrealEditor-InterchangeEngine.dll!UE::Interchange::FTaskImportObject_Async::Execute() [D:\build\++UE5\Sync\Engine\Source\Runtime\Interchange\Engine\Private\Tasks\InterchangeTaskImportObject.cpp:668]
+[2026.06.29-03.16.46:576][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa99d5ff UnrealEditor-InterchangeCore.dll!``UE::Interchange::FInterchangeTaskSystem::Tick'::`2'::<lambda_2>::operator()'::`29'::<lambda_2>::operator()() [D:\build\++UE5\Sync\Engine\Source\Runtime\Interchange\Core\Private\InterchangeTaskSystem.cpp:343]
+[2026.06.29-03.16.46:576][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa96b0fb UnrealEditor-InterchangeCore.dll!SetPromise<unsigned __int64,TUniqueFunction<unsigned __int64 __cdecl(void)> &>() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Async\Async.h:63]
+[2026.06.29-03.16.46:576][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa9d77b9 UnrealEditor-InterchangeCore.dll!TGraphTask<TAsyncGraphTask<unsigned __int64> >::ExecuteTask() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Async\TaskGraphInterfaces.h:696]
+[2026.06.29-03.16.46:576][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfaa15e40 UnrealEditor-InterchangeCore.dll!UE::Tasks::Private::FTaskBase::TryExecuteTask() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Tasks\TaskPrivate.h:518]
+[2026.06.29-03.16.46:576][725]LogOutputDevice: Error: [Callstack] 0x00007ffcfa9b2e08 UnrealEditor-InterchangeCore.dll!LowLevelTasks::TTaskDelegate<LowLevelTasks::FTask * __cdecl(bool),48>::TTaskDelegateImpl<`LowLevelTasks::FTask::Init<`UE::Tasks::Private::FTaskBase::Init'::`2'::<lambda_1> >'::`13'::<lambda_1>,0>::CallAndMove() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Async\Fundamental\TaskDelegate.h:171]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffd300843f7 UnrealEditor-Core.dll!LowLevelTasks::FTask::ExecuteTask() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Public\Async\Fundamental\Task.h:627]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffd30084154 UnrealEditor-Core.dll!LowLevelTasks::FScheduler::ExecuteTask() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Private\Async\Fundamental\Scheduler.cpp:397]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffd300a950e UnrealEditor-Core.dll!LowLevelTasks::FScheduler::WorkerLoop() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Private\Async\Fundamental\Scheduler.cpp:757]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffd30071185 UnrealEditor-Core.dll!`LowLevelTasks::FScheduler::CreateWorker'::`2'::<lambda_1>::operator()() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Private\Async\Fundamental\Scheduler.cpp:220]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffd302fecc4 UnrealEditor-Core.dll!FThreadImpl::Run() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Private\HAL\Thread.cpp:69]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffd30766cf8 UnrealEditor-Core.dll!FRunnableThreadWin::Run() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Private\Windows\WindowsRunnableThread.cpp:159]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffd3075fb0f UnrealEditor-Core.dll!FRunnableThreadWin::GuardedRun() [D:\build\++UE5\Sync\Engine\Source\Runtime\Core\Private\Windows\WindowsRunnableThread.cpp:79]
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffdb7737374 KERNEL32.DLL!UnknownFunction []
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: [Callstack] 0x00007ffdb7d1cc91 ntdll.dll!UnknownFunction []
+[2026.06.29-03.16.46:577][725]LogOutputDevice: Error: 

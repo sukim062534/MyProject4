@@ -1,0 +1,8 @@
+[21900:15780:0629/112019.102:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[21900:15676:0629/112019.151:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[21900:15780:0629/112019.168:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[21900:15780:0629/112113.634:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[21900:15780:0629/112130.101:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[8736:21988:0629/121556.650:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 8-C0E8539DF8133D887D1151BEFE3A814E will be ignored
+[5920:17688:0629/121557.788:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 1
+[21900:15780:0629/125555.033:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

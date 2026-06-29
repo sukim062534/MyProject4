@@ -1,0 +1,7 @@
+Breadcrumbs 'Parallel'
+ - CullLights 10x6x32 NumLights 0 NumCaptures 0
+ - ComputeLightGrid
+ - Scene
+ - RenderGraphExecute - /ViewFamilies
+ - SceneRender - ViewFamilies
+ - Frame 1276
